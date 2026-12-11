@@ -1,0 +1,1176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gusti N. // Creative Director & Motion / MV Portfolio</title>
+  <meta name="description" content="Interactive retro arcade portfolio of Gusti N. — Motion Designer, 3D Artist & Music Video Director.">
+  <meta name="theme-color" content="#0e0717">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Gusti N. // Motion & Music Video Portfolio">
+  <meta property="og:description" content="Explore music videos, 3D motion works, cassette deck player, and gachapon arcade.">
+  
+  <!-- Google Fonts: Fredoka & Titan One (Bubbly Sticker Font), Pacifico & Caveat (Cursive Script), Press Start 2P & VT323 (Retro Tech) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@700&family=Fredoka:wght@600;700;900&family=Pacifico&family=Press+Start+2P&family=Space+Grotesk:wght@400;600;700;900&family=Titan+One&family=VT323&display=swap" rel="stylesheet">
+  
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220%200%20100%20100%22><text y=%22.9em%22 font-size=%2290%22>📼</text></svg>">
+</head>
+<body class="selection:bg-pink-500 selection:text-white bg-[#0e0717]">
+
+  <!-- ===================================================================== -->
+  <!-- 1. RETRO HUD NAVIGATION BAR -->
+  <!-- ===================================================================== -->
+  <nav class="retro-nav py-2.5 px-4 sm:px-8">
+    <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-3">
+      
+      <!-- Logo / System Tag -->
+      <div class="flex items-center">
+        <a href="#" class="inline-flex items-center gap-2 hover:scale-105 transition group" title="motion PORTFOLIO">
+          <!-- Smooth Rounded Kawaii Star Left -->
+          <svg class="w-5 h-5 drop-shadow-[0_2px_4px_rgba(245,158,11,0.4)]" viewBox="0 0 24 24" fill="#fde047" stroke="#f59e0b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2.5l2.4 5.4 5.8.6c.9.1 1.3 1.2.6 1.8l-4.3 3.9 1.2 5.7c.2.9-.8 1.6-1.6 1.1L12 18.1l-5.1 2.9c-.8.5-1.8-.2-1.6-1.1l1.2-5.7-4.3-3.9c-.7-.6-.3-1.7.6-1.8l5.8-.6L12 2.5z"/>
+          </svg>
+          <span class="puffy-sticker-title text-sm sm:text-base tracking-wide flex items-center">
+            <span class="sticker-pink-script text-base sm:text-lg">motion</span>PORTFOLIO
+          </span>
+          <!-- Smooth Rounded Kawaii Star Right -->
+          <svg class="w-5 h-5 drop-shadow-[0_2px_4px_rgba(245,158,11,0.4)]" viewBox="0 0 24 24" fill="#fde047" stroke="#f59e0b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2.5l2.4 5.4 5.8.6c.9.1 1.3 1.2.6 1.8l-4.3 3.9 1.2 5.7c.2.9-.8 1.6-1.6 1.1L12 18.1l-5.1 2.9c-.8.5-1.8-.2-1.6-1.1l1.2-5.7-4.3-3.9c-.7-.6-.3-1.7.6-1.8l5.8-.6L12 2.5z"/>
+          </svg>
+        </a>
+      </div>
+
+      <!-- Section Navigation Pills -->
+      <div class="flex items-center flex-wrap gap-2 text-xs">
+        <a href="#cartridge-section" class="nav-pill hover:scale-105 transition">
+          <span>💿</span> Works
+        </a>
+        <button id="nav-waitlist-btn" class="nav-pill hover:scale-105 transition cursor-pointer">
+          <span>📋</span> Waitlist
+        </button>
+        <button id="nav-contact-btn" class="nav-pill hover:scale-105 transition cursor-pointer">
+          <span>💌</span> Contact Me
+        </button>
+        <a href="#gacha-section" class="nav-pill hover:scale-105 transition">
+          <span>🎰</span> Arcade
+        </a>
+      </div>
+
+      <!-- Controls: Clock & Sound -->
+      <div class="flex items-center gap-2.5">
+        <span id="retro-system-time" class="font-sans font-bold text-xs tracking-wider text-emerald-400 bg-black/60 px-3 py-1.5 rounded-full border border-emerald-500/30 shadow-inner">
+          SYSTEM: 00:00:00
+        </span>
+        <button id="toggle-sound-btn" class="font-sans font-bold text-xs tracking-wide px-3 py-1.5 rounded-full bg-black/60 border border-purple-500/30 text-emerald-400 hover:border-pink-500 hover:text-white transition flex items-center gap-1.5">
+          <span>🔊</span> SFX ON
+        </button>
+        <button class="btn-reset-draggables w-8 h-8 rounded-full bg-black/60 border border-white/20 text-zinc-300 hover:text-yellow-300 hover:border-yellow-400 transition flex items-center justify-center text-xs shadow" title="Reset dragged stickers to default positions">
+          ↺
+        </button>
+      </div>
+
+    </div>
+  </nav>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 1: PROFILE & KAWAII NEKO GAMING SUITE (COHESIVE WITH SECTION 2) -->
+  <!-- ===================================================================== -->
+  <section id="profile-section" class="ref4-stage-wrapper">
+
+    <!-- Big Retro Watermark Background Typography (Matching Section 2) -->
+    <div class="pointer-events-none absolute -left-8 top-10 font-['Chubby_Gum'] text-[160px] text-pink-300/25 leading-none select-none z-0">01</div>
+    <div class="pointer-events-none absolute -right-8 bottom-10 font-['Chubby_Gum'] text-[160px] text-pink-300/25 leading-none select-none z-0">04</div>
+
+    <!-- The Kawaii Canvas Stage (Balanced 2-Column Desk + Perimeter Draggables) -->
+    <div class="ref4-exact-canvas">
+
+      <!-- ================================================================= -->
+      <!-- CENTRAL BALANCED DOCK: NEKO CONSOLE (LEFT) + STUDIO NOTE (RIGHT)   -->
+      <!-- ================================================================= -->
+      <div class="profile-core-dock">
+
+        <!-- LEFT COLUMN: Kawaii Neko Console & Commission Status Pill -->
+        <div class="flex flex-col items-center gap-3 relative z-10">
+
+          <!-- 1. Kawaii Neko Handheld Console with 3D Cat Ears -->
+          <div class="kawaii-avatar-console select-none">
+            <!-- Cute 3D Cat Ears -->
+            <div class="neko-ear neko-ear-left">
+              <div class="neko-ear-inner"></div>
+            </div>
+            <div class="neko-ear neko-ear-right">
+              <div class="neko-ear-inner"></div>
+            </div>
+
+            <!-- Top Console Strip: Title & Dual Pastel LEDs -->
+            <div class="console-top-strip">
+              <div class="flex items-center gap-1.5 font-mono text-[10px] font-bold text-purple-900 tracking-wider">
+                <span class="text-pink-500 text-xs">🐾</span> NEKO POCKET // V-1.0
+              </div>
+              <div class="flex items-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 border border-[#322435] shadow-[0_0_6px_#34d399]" title="Power: ON"></span>
+                <span class="w-2.5 h-2.5 rounded-full bg-pink-400 border border-[#322435]" title="Battery: FULL"></span>
+              </div>
+            </div>
+
+            <!-- Center Screen Bezel with Avatar Image -->
+            <div class="console-screen-bezel">
+              <img id="profile-avatar-img" src="data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='240' height='240' viewBox='0 0 240 240'><rect width='240' height='240' fill='%23201335'/><circle cx='120' cy='95' r='42' fill='%23ec4899'/><path d='M45 220 Q120 150 195 220 Z' fill='%23ec4899'/></svg>" alt="Profile Avatar" draggable="false" class="w-full h-full object-cover transition-opacity duration-300" />
+              <script>
+                try {
+                  const cached = localStorage.getItem('retro_cached_site_settings');
+                  if (cached) {
+                    const s = JSON.parse(cached);
+                    if (s.about_photo_url) {
+                      document.getElementById('profile-avatar-img').src = s.about_photo_url;
+                    }
+                  }
+                } catch(e) {}
+              </script>
+            </div>
+
+            <!-- Bottom Console Controls: Cat Paw D-Pad, Speaker Slots, Candy Buttons -->
+            <div class="console-bottom-controls">
+              <!-- Mini Cream D-Pad with Cat Paw Bean -->
+              <div class="w-10 h-10 relative flex items-center justify-center">
+                <div class="absolute w-10 h-3.5 bg-[#fce7f3] border-2 border-[#322435] rounded-sm"></div>
+                <div class="absolute h-10 w-3.5 bg-[#fce7f3] border-2 border-[#322435] rounded-sm"></div>
+                <!-- Cute Center Pink Cat Paw -->
+                <div class="absolute w-3 h-3 rounded-full bg-pink-400 flex items-center justify-center text-[7px] text-white">🐾</div>
+              </div>
+
+              <!-- Speaker Grille Slits -->
+              <div class="flex flex-col gap-1">
+                <div class="w-6 h-1 bg-[#322435] rounded-full"></div>
+                <div class="w-6 h-1 bg-[#322435] rounded-full"></div>
+                <div class="w-6 h-1 bg-[#322435] rounded-full"></div>
+              </div>
+
+              <!-- Candy Action Buttons (A & B) -->
+              <div class="flex items-center gap-2">
+                <div class="w-8 h-8 rounded-full bg-[#fde047] border-2 border-[#322435] flex items-center justify-center font-bold text-xs text-[#322435] shadow-[2px_2px_0_#322435]">
+                  A
+                </div>
+                <div class="w-8 h-8 rounded-full bg-[#6ee7b7] border-2 border-[#322435] flex items-center justify-center font-bold text-xs text-[#322435] shadow-[2px_2px_0_#322435]">
+                  B
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Commission Status Pill Badge (Directly below Console) -->
+          <div class="ref4-drag-greenlight w-full" data-base-transform="rotate(0deg)" title="Click to cycle Commission Status">
+            <div class="kawaii-status-card flex flex-col items-center justify-center">
+              <div class="font-mono text-[9px] sm:text-[10px] font-black text-pink-600 tracking-widest uppercase mb-0.5">
+                ★ COMMISSION STATUS ★
+              </div>
+              <div id="status-badge-text" class="text-emerald-600 font-extrabold text-xs sm:text-sm flex items-center justify-center gap-2">
+                <span class="w-2.5 h-2.5 rounded-full bg-emerald-500 animate-pulse"></span> OPEN FOR WORK ♡
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- RIGHT COLUMN: Kawaii Studio About Sheet (Matching Ruby's clean About note) -->
+        <div class="neko-about-card select-none">
+          <!-- Top Window Titlebar -->
+          <div class="neko-about-titlebar">
+            <div class="flex items-center gap-2">
+              <span class="text-sm">🐾</span>
+              <span class="font-mono text-[11px] font-bold text-pink-300 tracking-wider">MOTION LAB // GUSTI N.</span>
+            </div>
+            <div class="flex items-center gap-1.5 font-mono text-[10px] text-pink-400">
+              <span>─</span>
+              <span>□</span>
+              <span class="text-pink-300">✕</span>
+            </div>
+          </div>
+
+          <!-- Profile Title & Friendly Greeting -->
+          <div class="flex items-center gap-3 mb-1">
+            <h1 id="profile-name" class="puffy-sticker-title text-2xl sm:text-3xl flex items-center flex-wrap gap-2">
+              <span>GUSTI N.</span>
+              <span class="sticker-pink-script text-xl sm:text-2xl">creative</span>
+            </h1>
+            <!-- Smooth Rounded Kawaii Cat Mascot Badge (Pure Vector Curves / Zero Spiky Text-Shadow) -->
+            <div class="inline-flex items-center justify-center p-1.5 bg-pink-100 rounded-full border-2 border-[#322435] shadow-[2px_2px_0_#322435] shrink-0" title="Kawaii Mascot">
+              <svg class="w-7 h-7 select-none" viewBox="0 0 36 36" fill="none">
+                <!-- Smooth Rounded Cat Head Base -->
+                <ellipse cx="18" cy="20" rx="13" ry="11" fill="#ffffff" stroke="#322435" stroke-width="2.5"/>
+                <!-- Smooth Curved Left Ear -->
+                <path d="M7 16 C6 8 13 8 13 14 Z" fill="#ffffff" stroke="#322435" stroke-width="2.5" stroke-linejoin="round"/>
+                <path d="M8.5 15 C8 10 12 10 12 14 Z" fill="#f472b6"/>
+                <!-- Smooth Curved Right Ear -->
+                <path d="M29 16 C30 8 23 8 23 14 Z" fill="#ffffff" stroke="#322435" stroke-width="2.5" stroke-linejoin="round"/>
+                <path d="M27.5 15 C28 10 24 10 24 14 Z" fill="#f472b6"/>
+                <!-- Big Sparkly Eyes -->
+                <circle cx="13" cy="19" r="2" fill="#322435"/>
+                <circle cx="23" cy="19" r="2" fill="#322435"/>
+                <circle cx="13.7" cy="18.2" r="0.7" fill="#ffffff"/>
+                <circle cx="23.7" cy="18.2" r="0.7" fill="#ffffff"/>
+                <!-- Soft Pink Blush Cheeks -->
+                <ellipse cx="9.5" cy="22" rx="2.2" ry="1.3" fill="#ff71ce" opacity="0.85"/>
+                <ellipse cx="26.5" cy="22" rx="2.2" ry="1.3" fill="#ff71ce" opacity="0.85"/>
+                <!-- Rounded Cute Smile (=^･ω･^=) -->
+                <path d="M15.5 21.5 Q18 24 20.5 21.5" stroke="#322435" stroke-width="2" stroke-linecap="round" fill="none"/>
+              </svg>
+            </div>
+          </div>
+
+          <p id="profile-handle" class="font-bubbly text-xs sm:text-sm font-bold text-pink-300 mb-2.5">
+            @gusti.creative • Motion Designer / MV Director
+          </p>
+
+          <p id="profile-bio" class="text-xs sm:text-sm text-pink-100 leading-relaxed mb-3.5">
+            Hi! I'm a music video editor & animator creating vibrant visual worlds for artists. Specializing in anime-style illustration, motion graphics, and lyric video production.
+          </p>
+
+          <!-- Motion Skill Badges (Clean SVG Icons, No generic emoji, No 4K/60FPS limits, No Cat Lover) -->
+          <div class="flex flex-wrap gap-2 mb-4">
+            <span class="neko-pill-chip">
+              <svg class="w-3.5 h-3.5 rounded-sm shrink-0" viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="4" fill="#00005b"/><text x="4" y="17" font-family="sans-serif" font-weight="900" font-size="12" fill="#9999ff">Ae</text></svg> After Effects
+            </span>
+            <span class="neko-pill-chip">
+              <svg class="w-3.5 h-3.5 text-pink-400 shrink-0" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 5.4 5.8.6-4.3 3.9 1.2 5.7L12 15l-5.1 2.6 1.2-5.7-4.3-3.9 5.8-.6L12 2z"/></svg> Anime MV
+            </span>
+            <span class="neko-pill-chip">
+              <svg class="w-3.5 h-3.5 text-cyan-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg> Lyric Video
+            </span>
+            <span class="neko-pill-chip">
+              <svg class="w-3.5 h-3.5 text-amber-400 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg> Motion Design
+            </span>
+          </div>
+
+          <!-- Socials as Clean Tape / Sticker Pills with Official Brand SVG Icons -->
+          <div id="profile-socials-container" class="flex flex-wrap gap-2 pt-2 border-t border-pink-500/20">
+            <a href="https://youtube.com" target="_blank" rel="noopener noreferrer" class="tape-social-btn" title="YouTube">
+              <svg class="w-3.5 h-3.5 shrink-0" viewBox="0 0 24 24" fill="#ff0000"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+              <span>YouTube</span>
+            </a>
+            <a href="https://vgen.co" target="_blank" rel="noopener noreferrer" class="tape-social-btn" title="VGen Commissions">
+              <svg class="w-3.5 h-3.5 shrink-0 rounded-[3px]" viewBox="0 0 24 24" fill="none"><rect width="24" height="24" rx="5" fill="#B8FF26"/><path d="M5.5 6L10.5 17.5H13.5L18.5 6H15.2L12 13.5L8.8 6H5.5Z" fill="#140b24"/></svg>
+              <span>VGen</span>
+            </a>
+            <a href="https://twitter.com" target="_blank" rel="noopener noreferrer" class="tape-social-btn" title="X (Twitter)">
+              <svg class="w-3.5 h-3.5 shrink-0 fill-current text-zinc-900" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+              <span>X (Twitter)</span>
+            </a>
+            <a href="mailto:gustinishfiansyah61@gmail.com" class="tape-social-btn" title="Contact Me">
+              <svg class="w-3.5 h-3.5 shrink-0 text-pink-600 stroke-current fill-none" viewBox="0 0 24 24" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span>Contact</span>
+            </a>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- ================================================================= -->
+      <!-- SURROUNDING DRAGGABLE KAWAII GADGETS (Desktop Only - Hidden on Mobile via CSS) -->
+      <!-- ================================================================= -->
+
+      <!-- 1. Draggable: Kawaii Pastel Retro Gamepad with Cat Paw (Top Left) -->
+      <div class="draggable-asset ref4-drag-gamepad" data-draggable="true" data-base-transform="rotate(-12deg)" title="Drag: Retro Controller">
+        <svg viewBox="0 0 200 120" class="w-full h-auto drop-shadow-[6px_6px_0_#322435]">
+          <!-- Gamepad Body -->
+          <rect x="8" y="12" width="184" height="96" rx="28" fill="#fdf2f8" stroke="#322435" stroke-width="5" />
+          <path d="M12 40 Q25 15 65 15 L135 15 Q175 15 188 40" fill="none" stroke="#f472b6" stroke-width="4" />
+          <!-- Cross D-Pad -->
+          <path d="M38 42 H52 V54 H64 V68 H52 V80 H38 V68 H26 V54 H38 Z" fill="#c084fc" stroke="#322435" stroke-width="3" />
+          <circle cx="45" cy="61" r="3.5" fill="#ffffff" />
+          <!-- Center Heart Home Button & Cat Paw Accent -->
+          <circle cx="100" cy="52" r="10" fill="#ff70a6" stroke="#322435" stroke-width="2.5" />
+          <text x="100" y="56" font-size="11" font-weight="900" fill="#ffffff" text-anchor="middle">♡</text>
+          <rect x="80" y="74" width="16" height="5" rx="2.5" fill="#322435" />
+          <rect x="104" y="74" width="16" height="5" rx="2.5" fill="#322435" />
+          <!-- 4 Pastel Candy Action Buttons -->
+          <circle cx="152" cy="42" r="9" fill="#fde047" stroke="#322435" stroke-width="2.5" />
+          <text x="152" y="46" font-family="'Space Grotesk', sans-serif" font-size="9" font-weight="900" fill="#322435" text-anchor="middle">Y</text>
+          <circle cx="168" cy="58" r="9" fill="#f472b6" stroke="#322435" stroke-width="2.5" />
+          <text x="168" y="62" font-family="'Space Grotesk', sans-serif" font-size="9" font-weight="900" fill="#322435" text-anchor="middle">B</text>
+          <circle cx="152" cy="74" r="9" fill="#6ee7b7" stroke="#322435" stroke-width="2.5" />
+          <text x="152" y="78" font-family="'Space Grotesk', sans-serif" font-size="9" font-weight="900" fill="#322435" text-anchor="middle">A</text>
+          <circle cx="136" cy="58" r="9" fill="#38bdf8" stroke="#322435" stroke-width="2.5" />
+          <text x="136" y="62" font-family="'Space Grotesk', sans-serif" font-size="9" font-weight="900" fill="#322435" text-anchor="middle">X</text>
+        </svg>
+      </div>
+
+      <!-- 2. Draggable: Kawaii Director Clapperboard with Cute Sleeping Cat (Top Right) -->
+      <div class="draggable-asset ref4-drag-dose" data-draggable="true" data-base-transform="rotate(4deg)" title="Drag: Director Slate with Cat">
+        <svg viewBox="0 0 240 160" class="w-full h-auto drop-shadow-[6px_6px_0_#322435]">
+          <!-- Slate Body -->
+          <rect x="8" y="52" width="224" height="100" rx="14" fill="#24133b" stroke="#322435" stroke-width="5" />
+          <rect x="14" y="58" width="212" height="88" rx="10" fill="none" stroke="#ff71ce" stroke-width="2.5" />
+          <!-- Clapper Stick with Candy Chevron Stripes -->
+          <g>
+            <rect x="8" y="18" width="224" height="28" rx="8" fill="#fdf2f8" stroke="#322435" stroke-width="5" />
+            <polygon points="35,18 55,18 35,46 15,46" fill="#f472b6" />
+            <polygon points="75,18 95,18 75,46 55,46" fill="#f472b6" />
+            <polygon points="115,18 135,18 115,46 95,46" fill="#f472b6" />
+            <polygon points="155,18 175,18 155,46 135,46" fill="#f472b6" />
+            <polygon points="195,18 215,18 195,46 175,46" fill="#f472b6" />
+          </g>
+          <!-- Cute White Sleeping Cat Curled on Top Stick! -->
+          <g>
+            <!-- Cat body -->
+            <path d="M140 24 C132 10 156 6 170 12 C184 12 188 24 180 26 Z" fill="#ffffff" stroke="#322435" stroke-width="3" />
+            <!-- Cat ears -->
+            <polygon points="144,14 140,4 150,8" fill="#ffccd5" stroke="#322435" stroke-width="2.5" />
+            <polygon points="164,8 172,4 168,14" fill="#ffccd5" stroke="#322435" stroke-width="2.5" />
+            <!-- Closed sleeping eyes ( ˘ω˘ ) -->
+            <path d="M148 18 Q152 22 156 18" fill="none" stroke="#322435" stroke-width="2" stroke-linecap="round" />
+            <path d="M160 18 Q164 22 168 18" fill="none" stroke="#322435" stroke-width="2" stroke-linecap="round" />
+            <!-- Cat tail dangling -->
+            <path d="M182 22 Q194 28 188 38 Q182 42 178 34" fill="none" stroke="#322435" stroke-width="3.5" stroke-linecap="round" />
+            <!-- Cute 'zzz' -->
+            <text x="186" y="10" font-family="'Space Grotesk', sans-serif" font-size="9" font-weight="900" fill="#f472b6">zZ</text>
+          </g>
+          <!-- Slate Typography -->
+          <text x="120" y="82" font-family="'Space Grotesk', sans-serif" font-size="12" font-weight="900" fill="#fde047" text-anchor="middle" letter-spacing="2">★ MOTION LAB PRODUCTIONS ★</text>
+          <text x="120" y="108" font-family="'Space Grotesk', sans-serif" font-size="18" font-weight="900" fill="#00f59b" text-anchor="middle" letter-spacing="1.5">DIRECTOR: GUSTI N.</text>
+          <text x="120" y="132" font-family="'Space Grotesk', monospace" font-size="11" font-weight="700" fill="#e9d5ff" text-anchor="middle" letter-spacing="1">SCENE: MV // PRO EDITION</text>
+        </svg>
+      </div>
+
+      <!-- 3. Draggable: Winged Angel Cat Mascot Charm (Right Flank) -->
+      <div class="draggable-asset ref4-drag-archery cursor-pointer" data-draggable="true" data-base-transform="rotate(8deg)" title="Kawaii Angel Cat Mascot">
+        <svg viewBox="0 0 160 160" class="w-full h-auto drop-shadow-[6px_6px_0_rgba(244,114,182,0.45)]">
+          <!-- Floating Halo -->
+          <ellipse cx="80" cy="24" rx="32" ry="10" fill="none" stroke="#322435" stroke-width="5" />
+          <ellipse cx="80" cy="24" rx="32" ry="10" fill="none" stroke="#fef08a" stroke-width="2.5" />
+          <!-- Left Wing -->
+          <path d="M45 75 Q15 65 10 90 Q15 110 40 100 Q20 115 35 125 Q55 125 55 105 Z" fill="#ffffff" stroke="#322435" stroke-width="4" />
+          <!-- Right Wing -->
+          <path d="M115 75 Q145 65 150 90 Q145 110 120 100 Q140 115 125 125 Q105 125 105 105 Z" fill="#ffffff" stroke="#322435" stroke-width="4" />
+          <!-- Cat Ears on Angel Ball -->
+          <polygon points="56,64 48,44 68,52" fill="#ff9ebb" stroke="#322435" stroke-width="4" stroke-linejoin="round"/>
+          <polygon points="58,60 52,48 66,54" fill="#ffccd5" />
+          <polygon points="104,64 112,44 92,52" fill="#ff9ebb" stroke="#322435" stroke-width="4" stroke-linejoin="round"/>
+          <polygon points="102,60 108,48 94,54" fill="#ffccd5" />
+          <!-- Chubby Pink Ball Body -->
+          <circle cx="80" cy="95" r="48" fill="#ff9ebb" stroke="#322435" stroke-width="5" />
+          <!-- Rosy Cheeks -->
+          <circle cx="58" cy="102" r="8" fill="#ff638b" opacity="0.75" />
+          <circle cx="102" cy="102" r="8" fill="#ff638b" opacity="0.75" />
+          <!-- Cat Eyes -->
+          <circle cx="68" cy="90" r="4.5" fill="#322435" />
+          <circle cx="92" cy="90" r="4.5" fill="#322435" />
+          <!-- Cat Whiskers -->
+          <line x1="44" y1="96" x2="56" y2="98" stroke="#322435" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="44" y1="104" x2="56" y2="102" stroke="#322435" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="116" y1="96" x2="104" y2="98" stroke="#322435" stroke-width="2.5" stroke-linecap="round"/>
+          <line x1="116" y1="104" x2="104" y2="102" stroke="#322435" stroke-width="2.5" stroke-linecap="round"/>
+          <!-- Sweet Cat Mouth (=^･ω･^=) -->
+          <path d="M75 97 Q80 101 85 97 Q90 101 95 97" fill="none" stroke="#322435" stroke-width="2.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+
+      <!-- 4. Draggable: Chunky Pastel Scrabble Candy Tiles (Bottom Left) -->
+      <div class="draggable-asset flex ref4-drag-roundabout items-center gap-1.5 cursor-grab" data-draggable="true" data-base-transform="rotate(-4deg)" title="Drag: Letter Tiles">
+        <div class="scrabble-tile tile-pink">♡</div>
+        <div class="scrabble-tile tile-charcoal">M<span class="tile-sub">1</span></div>
+        <div class="scrabble-tile tile-charcoal">O<span class="tile-sub">1</span></div>
+        <div class="scrabble-tile tile-charcoal">T<span class="tile-sub">1</span></div>
+        <div class="scrabble-tile tile-charcoal">I<span class="tile-sub">1</span></div>
+        <div class="scrabble-tile tile-charcoal">O<span class="tile-sub">1</span></div>
+        <div class="scrabble-tile tile-charcoal">N<span class="tile-sub">1</span></div>
+      </div>
+
+      <!-- 5. Draggable: Pastel Retro Floppy Disk / Memory Card (Lower Left Flank) -->
+      <div class="draggable-asset ref4-drag-id123" data-draggable="true" data-base-transform="rotate(6deg)" title="Drag: Memory Card">
+        <svg viewBox="0 0 140 140" class="w-full h-auto drop-shadow-[5px_5px_0_#322435]">
+          <!-- Floppy Body -->
+          <rect x="8" y="8" width="124" height="124" rx="12" fill="#5eead4" stroke="#322435" stroke-width="4.5" />
+          <rect x="26" y="8" width="88" height="42" rx="4" fill="#fdf2f8" stroke="#322435" stroke-width="3" />
+          <rect x="42" y="14" width="20" height="24" rx="2" fill="#322435" />
+          <rect x="20" y="58" width="100" height="66" rx="6" fill="#ffffff" stroke="#322435" stroke-width="2.5" />
+          <line x1="20" y1="74" x2="120" y2="74" stroke="#f472b6" stroke-width="2.5" />
+          <text x="70" y="69" font-family="'Space Grotesk', sans-serif" font-size="9" font-weight="900" fill="#322435" text-anchor="middle">GUSTI N. // MOTION LAB</text>
+          <text x="70" y="93" font-family="'Press Start 2P', monospace" font-size="8" font-weight="900" fill="#059669" text-anchor="middle">MV ASSETS</text>
+          <text x="70" y="112" font-family="'Space Grotesk', sans-serif" font-size="9" font-weight="700" fill="#71717a" text-anchor="middle">🐾 ORIGINAL ARCHIVE</text>
+        </svg>
+      </div>
+
+      <!-- 6. Draggable: Retro CAT.EXE Dialog Window (Direct Reference to Image 4!) -->
+      <div class="draggable-asset ref4-drag-catexe cursor-grab" data-draggable="true" data-base-transform="rotate(-3deg)" title="Drag: CAT.EXE Window">
+        <div class="retro-cat-window">
+          <!-- Titlebar -->
+          <div class="retro-cat-titlebar">
+            <span class="flex items-center gap-1.5 font-mono text-[10px] font-black text-purple-950 uppercase">
+              🐾 CAT.EXE
+            </span>
+            <span class="text-[9px] font-mono text-purple-900 font-bold bg-white/40 px-1.5 py-0.2 rounded border border-purple-900/40">✕</span>
+          </div>
+          <!-- Body -->
+          <div class="p-2.5 bg-[#1f1233] flex items-center gap-2.5">
+            <div class="w-9 h-9 rounded-lg bg-pink-500/20 border-2 border-[#ff71ce] flex items-center justify-center text-lg select-none">
+              🐱
+            </div>
+            <div class="flex-1">
+              <p class="font-mono text-[9px] text-pink-200 font-bold leading-tight mb-1.5">
+                READY TO RENDER MVs WITH LOVE! ♡
+              </p>
+              <div class="flex gap-1.5">
+                <span class="px-2 py-0.5 bg-[#ff71ce] text-purple-950 font-mono text-[9px] font-black rounded border border-[#322435] shadow-[1px_1px_0_#000]">PURR ♡</span>
+                <span class="px-2 py-0.5 bg-purple-900 text-pink-200 font-mono text-[9px] font-bold rounded border border-purple-700">RENDER</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7. Floating Smooth Rounded Stars & Pastel Sparkles -->
+      <div class="draggable-asset ref4-drag-tri-yellow" data-draggable="true" data-base-transform="rotate(18deg)" title="Drag: Smooth Star">
+        <svg viewBox="0 0 24 24" class="w-full h-full drop-shadow-[0_2px_4px_rgba(245,158,11,0.5)]" fill="#fde047" stroke="#f59e0b" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2.5l2.4 5.4 5.8.6c.9.1 1.3 1.2.6 1.8l-4.3 3.9 1.2 5.7c.2.9-.8 1.6-1.6 1.1L12 18.1l-5.1 2.9c-.8.5-1.8-.2-1.6-1.1l1.2-5.7-4.3-3.9c-.7-.6-.3-1.7.6-1.8l5.8-.6L12 2.5z"/>
+        </svg>
+      </div>
+      <div class="draggable-asset ref4-drag-tri-cyan" data-draggable="true" data-base-transform="rotate(-25deg)" title="Drag: Sparkle Star">
+        <svg viewBox="0 0 24 24" class="w-full h-full drop-shadow-[0_2px_4px_rgba(236,72,153,0.5)]" fill="#f472b6" stroke="#db2777" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2C12.5 7.5 16.5 11.5 22 12C16.5 12.5 12.5 16.5 12 22C11.5 16.5 7.5 12.5 2 12C7.5 11.5 11.5 7.5 12 2Z"/>
+        </svg>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- PURE FLOATING CASSETTE MODAL PLAYER (NO WHITE BG / CLEAN FLOATING MODAL) -->
+  <!-- ===================================================================== -->
+  <div id="hama-cassette-player-overlay" class="hama-fullscreen-player-modal hidden">
+    
+    <!-- Floating Minimal Top Controls (Above the cassette) -->
+    <div class="hama-floating-top-controls">
+      <button id="hama-back-btn" class="hama-floating-btn" title="Back to 3D Cartridge Rack">
+        ‹ BACK TO RACK
+      </button>
+      <div class="hama-floating-badge">
+        RETRO ARCHIVE // CASSETTE PLAYER
+      </div>
+      <div class="flex items-center gap-2">
+        <!-- Special Gacha Spin Button: Appears when rolled from Gachapon! -->
+        <button id="cassette-gacha-spin-btn" class="hama-floating-btn bg-gradient-to-r from-pink-500 to-purple-600 text-white font-bold border-pink-300 shadow-[0_4px_12px_rgba(236,72,153,0.45)] hover:scale-105 active:scale-95 transition hidden" title="Spin Another Surprise Capsule MV">
+          🎰 SPIN AGAIN
+        </button>
+        <button id="cassette-details-btn" class="hama-floating-btn" title="Open Full 1080p Theater & Project Details">
+          📺 DETAILS
+        </button>
+        <button id="hama-toggle-tilt-btn" class="hama-floating-btn" title="Toggle Tilted vs Flat View">
+          ↺ TOGGLE TILT (-13° / 0°)
+        </button>
+        <button id="hama-close-corner-btn" class="hama-floating-close-btn" title="Close (ESC)">
+          ✕ CLOSE
+        </button>
+      </div>
+    </div>
+
+    <!-- Center Stage: The Tilted Cassette Tape & Vertical Chapter Spines -->
+    <div class="hama-floating-cassette-stage">
+      
+      <!-- Draggable Floating Anime Stickers -->
+      <div class="draggable-asset hama-float-sticker sticker-note" data-draggable="true" data-base-transform="rotate(12deg)">🎵</div>
+      <div class="draggable-asset hama-float-sticker sticker-avocado" data-draggable="true" data-base-transform="rotate(-15deg)">🥑</div>
+      <div class="draggable-asset hama-float-sticker sticker-eggplant" data-draggable="true" data-base-transform="rotate(25deg)">🍆</div>
+      <div class="draggable-asset hama-float-sticker sticker-new-bubble" data-draggable="true" data-base-transform="rotate(-8deg)">NEW</div>
+
+      <!-- LEFT FLOATING STICKER TITLE BADGE (Inspired by "STAR of the SHOW" sticker aesthetic) -->
+      <div id="cassette-left-sticker-card" class="draggable-asset hama-left-sticker-card" data-draggable="true" data-base-transform="rotate(-5deg)">
+        <div class="sticker-die-cut-body">
+          <!-- Top Tag Pill Header -->
+          <div class="flex items-center justify-between gap-2 mb-2">
+            <span id="sticker-category-badge" class="sticker-pill-category">
+              ★ [MV] SPECIAL
+            </span>
+            <span id="sticker-spine-code" class="sticker-pill-code">
+              CH.000
+            </span>
+          </div>
+
+          <!-- Main Title with Star of the Show puffy contour bubble styling -->
+          <div class="sticker-title-area">
+            <h3 id="cassette-sticker-title" class="puffy-sticker-title">
+              Still Blank
+            </h3>
+          </div>
+
+          <!-- Authentic Meta Row (No fake 'by GUSTI CREATIVE') -->
+          <div class="sticker-meta-row flex items-center justify-between text-xs text-purple-900 font-sans font-bold pt-1.5 pb-0.5">
+            <span id="cassette-sticker-category-tag" class="text-pink-600 font-mono text-[10px] tracking-wider uppercase font-bold">OFFICIAL MV</span>
+            <span class="text-purple-950/70 text-[10px] font-mono tracking-wide">DIRECTED BY GUSTI N.</span>
+          </div>
+
+          <!-- Live Playback Status & Kawaii Hearts -->
+          <div class="sticker-bottom-row">
+            <div id="cassette-sticker-status" class="sticker-status-badge">
+              <span class="status-pulse-dot"></span>
+              <span id="cassette-status-text">CLICK CASSETTE / PLAY</span>
+            </div>
+            <div class="sticker-hearts">♡ ♥ ♡</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- The Tilted Cassette Shell (Fixed sleek height, does NOT stretch or expand on play!) -->
+      <div id="hama-tilted-cassette-card" class="hama-cassette-body-3d">
+        
+        <!-- Realistic Corner Screws -->
+        <div class="cas-screw screw-tl"></div>
+        <div class="cas-screw screw-tr"></div>
+        <div class="cas-screw screw-bl"></div>
+        <div class="cas-screw screw-br"></div>
+
+        <!-- Top Brand Header -->
+        <div class="flex items-center justify-between px-3 pt-2 pb-1 border-b border-zinc-200">
+          <span class="font-pixel text-[10px] text-zinc-500">HM CASSETTE™</span>
+          <div class="flex items-center gap-3 text-[10px] text-zinc-400 font-mono">
+            <span>CHNT</span>
+            <span>NR</span>
+          </div>
+        </div>
+
+        <!-- White Paper Label Sheet -->
+        <div class="hama-label-sheet">
+          <div class="flex justify-between items-start">
+            <div class="flex items-center gap-1.5">
+              <span class="text-[11px] text-zinc-400">SIDE</span>
+              <span id="cassette-dynamic-side" class="bg-red-500 text-white font-bold text-[11px] px-1.5 py-0.2 rounded">SIDE-A</span>
+            </div>
+            <div class="text-[9px] text-zinc-400 font-mono text-right leading-tight">
+              NR<br>
+              □ ON<br>
+              ☑ OFF
+            </div>
+          </div>
+
+          <!-- Center 16:9 Cassette Tape Window (Fixed 16:9 Before & During Play) -->
+          <div class="hama-cassette-tape-window">
+            
+            <!-- In-Cassette Video Embed Box (Active when playing, fills the exact 16:9 window slot cleanly!) -->
+            <div id="cassette-video-embed-box" class="absolute inset-0 w-full h-full hidden"></div>
+
+            <!-- Default Center Spools with Rotating Reels, C-90 Badge & YouTube Thumbnail Preview (when idle) -->
+            <div id="cassette-default-window" class="absolute inset-0 w-full h-full flex items-center justify-between px-8 relative overflow-hidden bg-black">
+              <!-- Real YouTube Thumbnail Preview Background -->
+              <img id="cassette-thumbnail-preview" src="" alt="MV Thumbnail Preview" class="absolute inset-0 w-full h-full object-cover opacity-95 filter contrast-105 brightness-100 transition-all pointer-events-none" />
+              
+              <!-- Subtle dark film vignette to ensure spools remain crystal clear without hiding YouTube thumbnail -->
+              <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-black/20 to-black/40 pointer-events-none"></div>
+
+              <!-- Left Spool Reel with Teeth -->
+              <div class="active-spinning-reel z-10">
+                <div class="spool-teeth-center"></div>
+              </div>
+
+              <!-- Gauge and Holographic C-90 Badge -->
+              <div class="flex flex-col items-center gap-1 z-10">
+                <div class="holo-c90-badge">C-90</div>
+                <div class="text-[10px] text-zinc-300 font-mono font-bold drop-shadow">50</div>
+              </div>
+
+              <!-- Right Spool Reel with Teeth -->
+              <div class="active-spinning-reel z-10">
+                <div class="spool-teeth-center"></div>
+              </div>
+            </div>
+
+            <!-- Subtle 1080p HD Corner Pill (Unobtrusive & outside of video focus area) -->
+            <div id="cassette-playing-corner-badge" class="absolute top-2 right-2 z-30 pointer-events-none hidden">
+              <span class="font-mono text-[9px] bg-red-600/90 text-white font-bold px-2 py-0.5 rounded shadow flex items-center gap-1">
+                <span class="w-1.5 h-1.5 rounded-full bg-white animate-pulse"></span> 1080p HD
+              </span>
+            </div>
+
+          </div>
+
+          <!-- Bottom Subtitle & Story Log Badge -->
+          <div class="flex items-center justify-between text-xs pt-1 border-t border-zinc-100">
+            <span class="font-mono text-zinc-600 text-[11px]">Main Story Season 1</span>
+            <span class="bg-black text-[#38bdf8] font-bold text-[9px] px-2 py-0.5 rounded font-mono">STORY LOG CASSETTE</span>
+          </div>
+        </div>
+
+        <!-- Lime Green Play Button -->
+        <button id="cassette-play-btn" class="hama-lime-play-btn" title="Play MV Now">
+          ▶ PLAY CASSETTE
+        </button>
+
+      </div>
+
+      <!-- Right Shelf: Chapter Spines (Vertical on desktop, Sleek horizontal touch swipe on mobile) -->
+      <div class="hama-right-shelf">
+        <div class="flex items-center justify-between px-1 text-[11px] font-mono font-bold text-pink-300">
+          <span>📼 TRACK ARCHIVE</span>
+          <span class="text-zinc-400 text-[10px] md:hidden">SWIPE ⇄</span>
+          <span class="text-zinc-400 text-[10px] hidden md:inline">SELECT ⇩</span>
+        </div>
+        <div id="hama-spines-container" class="hama-spines-flex">
+          <!-- Populated by JS -->
+        </div>
+        <div id="hama-next-spine-btn" class="hama-next-arrow-btn">
+          NEXT TRACK ➔
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 2: SWEET BOOM CRT WORLD 3D (IMAGE 3 KAWAII PASTEL ARCADE)    -->
+  <!-- ===================================================================== -->
+  <section id="cartridge-section" class="sweetboom-exact-stage relative overflow-hidden">
+    
+    <!-- Big Retro Watermark Background Typography (Exact Image 3 Aesthetic) -->
+    <div class="pointer-events-none absolute -left-10 top-12 font-['Chubby_Gum'] text-[180px] text-white/30 leading-none select-none z-0">06</div>
+    <div class="pointer-events-none absolute -right-12 bottom-12 font-['Chubby_Gum'] text-[180px] text-white/30 leading-none select-none z-0">21</div>
+
+    <!-- Centered Stage Container (Guarantees floating kawaii assets NEVER clip screen edges!) -->
+    <div class="max-w-6xl mx-auto px-4 relative z-10">
+
+      <!-- Top Action Bar: Dynamic Category Filter Pills (Simple MV, Semi Complex, Complex, All) -->
+      <div class="flex items-center justify-center sm:justify-end flex-wrap gap-2 relative z-20 mb-3" id="rack-filter-container">
+        <!-- Injected dynamically by stack3d.js from Supabase/portfolio categories -->
+      </div>
+
+      <!-- Draggable Kawaii Assets Extracted Directly from Image 3 (Hidden on mobile via CSS media queries!) -->
+      
+      <!-- 1. Pink Nintendo Wii Remote Controller (Draggable SVG Vector) -->
+      <div class="draggable-asset absolute top-12 left-2 sm:left-6 z-30 w-16 sm:w-20 cursor-grab drop-shadow-[8px_8px_0_rgba(0,0,0,0.25)]" data-draggable="true" data-base-transform="rotate(-28deg)" title="Drag: Retro Wii Remote">
+        <svg viewBox="0 0 110 320" class="w-full h-auto">
+          <!-- Wrist strap dangling from bottom -->
+          <path d="M55 315 C55 340 30 360 45 375 C55 385 70 375 65 355 C60 340 55 315 55 315" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" />
+          <circle cx="55" cy="340" r="7" fill="#ff70a6" stroke="#fff" stroke-width="2" />
+          <!-- Main Remote Body -->
+          <rect x="10" y="10" width="90" height="305" rx="24" fill="#ff8da7" stroke="#322435" stroke-width="6" />
+          <!-- Inner Faceplate -->
+          <rect x="18" y="20" width="74" height="285" rx="18" fill="#ffa8be" stroke="#322435" stroke-width="3" />
+          <!-- Power Button -->
+          <circle cx="55" cy="40" r="10" fill="#ffffff" stroke="#322435" stroke-width="3" />
+          <path d="M55 34 L55 40" stroke="#ff70a6" stroke-width="2.5" stroke-linecap="round" />
+          <!-- Cross D-Pad -->
+          <path d="M46 65 H64 V78 H77 V96 H64 V109 H46 V96 H33 V78 H46 Z" fill="#ffffff" stroke="#322435" stroke-width="4" />
+          <circle cx="55" cy="87" r="4" fill="#ff70a6" />
+          <!-- Large Round A Button with Heart -->
+          <circle cx="55" cy="138" r="18" fill="#ffffff" stroke="#322435" stroke-width="4" />
+          <text x="55" y="145" font-size="16" font-weight="900" fill="#ff70a6" text-anchor="middle">♡</text>
+          <!-- Minus, Home, Plus Buttons -->
+          <circle cx="36" cy="180" r="6" fill="#ffffff" stroke="#322435" stroke-width="2.5" />
+          <circle cx="55" cy="180" r="7" fill="#ff70a6" stroke="#322435" stroke-width="2.5" />
+          <circle cx="74" cy="180" r="6" fill="#ffffff" stroke="#322435" stroke-width="2.5" />
+          <!-- Speaker Grille Dots -->
+          <g fill="#322435">
+            <circle cx="48" cy="208" r="2.5" /><circle cx="55" cy="208" r="2.5" /><circle cx="62" cy="208" r="2.5" />
+            <circle cx="48" cy="216" r="2.5" /><circle cx="55" cy="216" r="2.5" /><circle cx="62" cy="216" r="2.5" />
+          </g>
+          <!-- 1 and 2 Buttons -->
+          <circle cx="55" cy="242" r="11" fill="#ffffff" stroke="#322435" stroke-width="3" />
+          <text x="55" y="247" font-size="12" font-weight="900" fill="#322435" text-anchor="middle">1</text>
+          <circle cx="55" cy="272" r="11" fill="#ffffff" stroke="#322435" stroke-width="3" />
+          <text x="55" y="277" font-size="12" font-weight="900" fill="#322435" text-anchor="middle">2</text>
+          <!-- Player LEDs -->
+          <circle cx="40" cy="296" r="2.5" fill="#38bdf8" />
+          <circle cx="50" cy="296" r="2" fill="#322435" />
+          <circle cx="60" cy="296" r="2" fill="#322435" />
+          <circle cx="70" cy="296" r="2" fill="#322435" />
+        </svg>
+      </div>
+
+      <!-- 2. Retro Gamepad / Mini Console (Top Right from Image 3) -->
+      <div class="draggable-asset absolute top-2 right-1 sm:right-3 z-30 w-20 sm:w-24 cursor-grab drop-shadow-[8px_8px_0_rgba(0,0,0,0.25)]" data-draggable="true" data-base-transform="rotate(18deg)" title="Drag: Retro Controller">
+        <svg viewBox="0 0 160 120" class="w-full h-auto">
+          <rect x="8" y="10" width="144" height="100" rx="16" fill="#fff5f8" stroke="#322435" stroke-width="6" />
+          <!-- Pink Header Strip -->
+          <rect x="8" y="10" width="144" height="28" rx="12" fill="#ff8da7" stroke="#322435" stroke-width="4" />
+          <!-- Pink D-Pad -->
+          <path d="M28 58 H40 V68 H50 V80 H40 V92 H28 V80 H18 V68 H28 Z" fill="#ff70a6" stroke="#322435" stroke-width="3" />
+          <!-- Twin Sliders -->
+          <rect x="62" y="55" width="40" height="8" rx="4" fill="#322435" />
+          <rect x="62" y="70" width="40" height="8" rx="4" fill="#322435" />
+          <!-- Twin Round Buttons -->
+          <circle cx="120" cy="62" r="10" fill="#ff70a6" stroke="#322435" stroke-width="3" />
+          <circle cx="134" cy="80" r="10" fill="#38bdf8" stroke="#322435" stroke-width="3" />
+        </svg>
+      </div>
+
+      <!-- 3. Pink Winged Angel Mascot Ball (Bottom Right from Image 3) -->
+      <div class="draggable-asset absolute bottom-24 right-2 sm:right-8 z-30 w-20 sm:w-24 cursor-grab drop-shadow-[8px_8px_0_rgba(255,112,166,0.35)]" data-draggable="true" data-base-transform="rotate(6deg)" title="Drag: Kawaii Angel Ball">
+        <svg viewBox="0 0 160 160" class="w-full h-auto">
+          <!-- Floating Halo -->
+          <ellipse cx="80" cy="28" rx="34" ry="12" fill="none" stroke="#322435" stroke-width="6" />
+          <ellipse cx="80" cy="28" rx="34" ry="12" fill="none" stroke="#fef08a" stroke-width="2" />
+          <!-- Left Wing -->
+          <path d="M45 75 Q15 65 10 90 Q15 110 40 100 Q20 115 35 125 Q55 125 55 105 Z" fill="#ffffff" stroke="#322435" stroke-width="4" />
+          <!-- Right Wing -->
+          <path d="M115 75 Q145 65 150 90 Q145 110 120 100 Q140 115 125 125 Q105 125 105 105 Z" fill="#ffffff" stroke="#322435" stroke-width="4" />
+          <!-- Chubby Pink Ball Body -->
+          <circle cx="80" cy="95" r="48" fill="#ff9ebb" stroke="#322435" stroke-width="6" />
+          <!-- Rosy Cheeks -->
+          <circle cx="58" cy="102" r="8" fill="#ff638b" opacity="0.7" />
+          <circle cx="102" cy="102" r="8" fill="#ff638b" opacity="0.7" />
+          <!-- Cute Eyes -->
+          <circle cx="68" cy="90" r="4.5" fill="#322435" />
+          <circle cx="92" cy="90" r="4.5" fill="#322435" />
+          <!-- Heart Tattoo Cheek -->
+          <path d="M112 84 Q112 80 116 80 Q120 80 120 84 Q120 88 116 92 Q112 88 112 84 Z" fill="#322435" />
+        </svg>
+      </div>
+
+      <!-- 4. Scrabble / Crossword Chunky Letter Tiles (Matching Image 3 "STAR" & "ROCK") -->
+      <div class="draggable-asset absolute top-1/2 left-2 sm:left-6 z-30 flex flex-col gap-2 cursor-grab" data-draggable="true" data-base-transform="rotate(-8deg)">
+        <div class="scrabble-tile tile-charcoal">S<span class="tile-sub">1</span></div>
+        <div class="scrabble-tile tile-charcoal">T<span class="tile-sub">1</span></div>
+        <div class="scrabble-tile tile-charcoal">A<span class="tile-sub">1</span></div>
+        <div class="scrabble-tile tile-charcoal">R<span class="tile-sub">1</span></div>
+      </div>
+
+      <div class="draggable-asset absolute bottom-28 left-8 sm:left-16 z-30 flex gap-2 cursor-grab" data-draggable="true" data-base-transform="rotate(6deg)">
+        <div class="scrabble-tile tile-pink">♡</div>
+        <div class="scrabble-tile tile-charcoal">R<span class="tile-sub">1</span></div>
+        <div class="scrabble-tile tile-charcoal">O<span class="tile-sub">1</span></div>
+        <div class="scrabble-tile tile-charcoal">C<span class="tile-sub">3</span></div>
+        <div class="scrabble-tile tile-charcoal">K<span class="tile-sub">5</span></div>
+      </div>
+
+      <!-- 5. PRIMADONNA GIRL Badge from Image 3 -->
+      <div class="draggable-asset absolute top-16 right-1/4 z-30 cursor-grab" data-draggable="true" data-base-transform="rotate(4deg)">
+        <div class="px-4 py-1.5 bg-[#fce7f3] rounded-full border-3 border-[#322435] shadow-[4px_4px_0_#322435] flex items-center gap-1.5">
+          <span class="text-xs text-purple-900 font-bold font-mono tracking-wide">PRIMADONNA GIRL ♡</span>
+        </div>
+      </div>
+
+      <!-- Real 3D WebGL Stepped Cartridge Rack Viewport (Exact 100% Replication of Reference 2) -->
+      <div class="sweetboom-isometric-rack-container relative z-20">
+        <div id="sweetboom-three-canvas-box" class="relative w-full h-[620px] rounded-3xl overflow-hidden shadow-[0_25px_60px_rgba(0,0,0,0.65)] bg-[#12081e]">
+
+          <!-- Bottom Right 4 Small Preview Windows (Exact Reference 2 - Hidden on small mobile to avoid blocking rack) -->
+          <div class="sweetboom-corner-accent-panel absolute bottom-4 right-4 z-20">
+            <!-- Diagonal Purple Corner Plate -->
+            <div class="sweetboom-corner-purple-plate"></div>
+
+            <div class="sweetboom-4windows-grid">
+              
+              <!-- Window 1: Complex MV -->
+              <div class="sweetboom-preview-window win-purple cursor-pointer transform hover:scale-105 transition-all" data-work-index="0" title="Click to play in Cassette">
+                <div class="preview-win-header bg-gradient-to-r from-purple-800 to-indigo-700 text-white flex items-center justify-between px-2 py-0.5 text-[9px] font-pixel border-b border-black">
+                  <span>Complex MV</span>
+                  <span class="hover:text-pink-300">✕</span>
+                </div>
+                <div class="preview-win-body relative overflow-hidden bg-black">
+                  <img class="preview-win-img w-full h-full object-cover" src="/assets/ref2_win_oook.png" alt="Preview 1" />
+                  <div class="preview-win-badge absolute bottom-0.5 right-0.5 bg-pink-600 text-white text-[8px] font-mono px-1 rounded font-bold">1080p</div>
+                </div>
+              </div>
+
+              <!-- Window 2: Music Video -->
+              <div class="sweetboom-preview-window win-cyan cursor-pointer transform hover:scale-105 transition-all" data-work-index="1" title="Click to play in Cassette">
+                <div class="preview-win-header bg-gradient-to-r from-cyan-600 to-teal-600 text-black flex items-center justify-between px-2 py-0.5 text-[9px] font-pixel font-bold border-b border-black">
+                  <span>Music Video</span>
+                  <span class="hover:text-white">✕</span>
+                </div>
+                <div class="preview-win-body relative overflow-hidden bg-black">
+                  <img class="preview-win-img w-full h-full object-cover" src="/assets/ref2_win_yellow.png" alt="Preview 2" />
+                  <div class="preview-win-badge absolute bottom-0.5 right-0.5 bg-cyan-400 text-black text-[8px] font-mono font-bold px-1 rounded">OFFICIAL MV</div>
+                </div>
+              </div>
+
+              <!-- Window 3: Semi Complex -->
+              <div class="sweetboom-preview-window win-pink cursor-pointer transform hover:scale-105 transition-all" data-work-index="2" title="Click to play in Cassette">
+                <div class="preview-win-header bg-gradient-to-r from-pink-600 to-rose-600 text-white flex items-center justify-between px-2 py-0.5 text-[9px] font-pixel border-b border-black">
+                  <span>Semi Complex</span>
+                  <span class="hover:text-yellow-300">✕</span>
+                </div>
+                <div class="preview-win-body relative overflow-hidden bg-black">
+                  <img class="preview-win-img w-full h-full object-cover" src="/assets/ref2_win_poly.png" alt="Preview 3" />
+                  <div class="preview-win-badge absolute bottom-0.5 right-0.5 bg-purple-600 text-white text-[8px] font-mono px-1 rounded font-bold">MV</div>
+                </div>
+              </div>
+
+              <!-- Window 4: Simple MV -->
+              <div class="sweetboom-preview-window win-mint cursor-pointer transform hover:scale-105 transition-all" data-work-index="3" title="Click to play in Cassette">
+                <div class="preview-win-header bg-gradient-to-r from-emerald-600 to-teal-700 text-black flex items-center justify-between px-2 py-0.5 text-[9px] font-pixel font-bold border-b border-black">
+                  <span>Simple MV</span>
+                  <span class="hover:text-white">✕</span>
+                </div>
+                <div class="preview-win-body relative overflow-hidden bg-black">
+                  <img class="preview-win-img w-full h-full object-cover" src="/assets/ref2_win_joy.png" alt="Preview 4" />
+                  <div class="preview-win-badge absolute bottom-0.5 right-0.5 bg-emerald-400 text-black text-[8px] font-mono font-bold px-1 rounded">SPECIAL</div>
+                </div>
+              </div>
+
+            </div>
+
+            <!-- Designer Tag under the 4 windows -->
+            <div class="mt-1.5 flex justify-end">
+              <div class="bg-black/85 border border-purple-500/80 px-2.5 py-0.5 rounded shadow-[2px_2px_0_#000]">
+                <span class="text-[9px] text-purple-400 font-mono font-bold">DIRECTION:</span>
+                <span class="text-[10px] font-extrabold text-cyan-300 ml-1">GUSTI N. ✦</span>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- Kawaii Puffy Sticker Floating Title Card (Placed OUTSIDE on the RIGHT!) -->
+        <div id="sweetboom-hover-tooltip" class="absolute top-16 sm:top-20 md:top-24 -right-2 sm:-right-6 md:-right-10 lg:-right-14 xl:-right-20 z-40 cursor-pointer transition-all duration-300 ease-out w-[90%] sm:w-[340px] md:w-[350px] hover:scale-105 active:scale-95 select-none drop-shadow-[0_20px_40px_rgba(0,0,0,0.6)]" title="Click to Play in Cassette">
+          <div class="sticker-die-cut-body bg-[#fff5f8] border-4 border-[#ffb6c1] rounded-3xl p-3 sm:p-3.5 shadow-[0_16px_36px_rgba(0,0,0,0.45),5px_7px_0_#322435] transform -rotate-1 relative overflow-hidden">
+            
+            <!-- Top Row: Category Pill + Track Code + Tiny Hearts -->
+            <div class="flex items-center justify-between gap-2 mb-1.5">
+              <span id="tooltip-category-badge" class="sticker-pill-category bg-gradient-to-r from-pink-500 to-rose-500 text-white font-pixel text-[9px] px-3 py-1 rounded-full border-2 border-white shadow-[0_2px_6px_rgba(255,91,167,0.4)] uppercase">
+                ★ OFFICIAL MV
+              </span>
+              <div class="flex items-center gap-1.5">
+                <span id="tooltip-track-code" class="sticker-pill-code bg-[#1e1b4b] text-[#38bdf8] font-pixel text-[8px] px-2.5 py-0.5 rounded-full border border-[rgba(56,189,248,0.4)]">
+                  CH.001
+                </span>
+                <span class="text-pink-400 text-xs tracking-widest opacity-60">♡ ♡</span>
+              </div>
+            </div>
+
+            <!-- Main Title in Chubby Bubble Sticker Typography -->
+            <div class="sticker-title-area my-1 min-h-[44px] flex items-center">
+              <h3 id="tooltip-title" class="puffy-sticker-title font-['Chubby_Gum',Fredoka,sans-serif] text-sm sm:text-base leading-snug text-[#261f33] font-bold line-clamp-2">
+                Project Title
+              </h3>
+            </div>
+
+            <!-- Meta Row: Category • Year & Directed by Gusti N. -->
+            <div class="flex items-center justify-between text-[10px] font-mono font-bold text-pink-600 mb-1.5">
+              <span id="tooltip-meta-info" class="tracking-wider uppercase">MOTION • SHOWCASE</span>
+              <span class="text-purple-950/70 text-[9px] tracking-wide">DIRECTED BY GUSTI N.</span>
+            </div>
+
+            <!-- Dashed Divider -->
+            <div class="border-t-2 border-dashed border-pink-200 pt-1.5 flex items-center justify-between">
+              <!-- Status Pill -->
+              <div class="inline-flex items-center gap-1.5 bg-white text-pink-600 font-sans font-extrabold text-[9px] sm:text-[10px] px-2.5 py-0.5 rounded-full border border-pink-400 shadow-sm">
+                <span class="status-pulse-dot"></span>
+                <span id="tooltip-status-text">CLICK CASSETTE / PLAY</span>
+              </div>
+              <!-- Kawaii Pink Hearts -->
+              <div class="sticker-hearts text-pink-400 text-xs tracking-wider">♡ ♥ ♡</div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+
+      <!-- Designer Credit Bar -->
+      <div class="flex justify-end relative z-20 mt-4">
+        <div class="sweetboom-designer-pill bg-white border-2 border-pink-400 shadow-[3px_3px_0_#ff70a6]">
+          <span class="text-purple-600 font-bold">DIRECTION:</span>
+          <span class="font-extrabold text-purple-950 ml-1">GUSTI N. ✦</span>
+        </div>
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- SECTION 3: GACHAPON MACHINE ARCADE (PURE 3D VECTOR CRAFTED ASSET)     -->
+  <!-- ===================================================================== -->
+  <section id="gacha-section" class="gachapon-exact-stage relative overflow-hidden">
+    
+    <!-- Top Quote Banner (Exact Reference 1) -->
+    <div class="text-center max-w-xl mx-auto px-4 mb-4 relative z-20">
+      <h2 class="font-script text-4xl text-purple-900 mb-1">
+        I'm Worthy of Love ♡
+      </h2>
+      <div class="inline-block bg-white/95 text-purple-900 font-sans text-xs sm:text-sm font-semibold px-6 py-2 rounded-full border-2 border-purple-400 shadow-md">
+        I deserved to be loved as a whole and not just parts of me.
+      </div>
+    </div>
+
+    <!-- Pure Crafted Vector 3D Gachapon Arcade Machine -->
+    <div class="gachapon-machine-cabinet-3d relative z-20">
+      
+      <!-- Top Arch "LOVE ♡" Marquee Plate -->
+      <div class="gacha-marquee-banner-plate">
+        <span>LOVE ♡</span>
+      </div>
+
+      <!-- Clear Glass Dome with 3D Spherical Physics Canvas -->
+      <div class="gacha-glass-dome-shell">
+        <canvas id="gacha-physics-canvas" class="gacha-physics-canvas-layer"></canvas>
+        <div class="gacha-glass-gloss-highlight"></div>
+      </div>
+
+      <!-- Lower Control Panel -->
+      <div class="gacha-control-deck">
+        
+        <!-- 3 Decorative Circles on Header -->
+        <div class="flex justify-center gap-2 mb-2">
+          <div class="w-3.5 h-3.5 rounded-full bg-pink-300 border-2 border-purple-950"></div>
+          <div class="w-3.5 h-3.5 rounded-full bg-pink-300 border-2 border-purple-950"></div>
+          <div class="w-3.5 h-3.5 rounded-full bg-pink-300 border-2 border-purple-950"></div>
+        </div>
+
+        <div class="flex items-center justify-between gap-3">
+          <!-- Coin Slot '0' -->
+          <div class="gacha-slot-zero" title="Insert 100 Coin">0</div>
+
+          <!-- Dispenser Drop Hatch with Glowing Hearts -->
+          <div id="gacha-drop-hatch" class="gacha-center-hatch">
+            <span class="heart-token heart-a">♥</span>
+            <span class="heart-token heart-b">♥</span>
+            <span class="heart-token heart-c">♥</span>
+          </div>
+
+          <!-- 3 Horizontal Vents -->
+          <div class="gacha-three-vents">
+            <div class="vent-bar"></div>
+            <div class="vent-bar"></div>
+            <div class="vent-bar"></div>
+          </div>
+        </div>
+
+        <!-- 3D Metallic Crank Handle Mechanism on the Right -->
+        <div class="gacha-crank-side-mechanism">
+          <div id="gacha-crank-interactive" class="gacha-crank-arm-lever" title="Click or turn crank 360°">
+            <div class="crank-ball-head"></div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Checkered Floor with Hearts Spilling Out at the Bottom -->
+      <div class="gacha-bottom-checkered-floor">
+        <span class="floor-heart fh-1">♥</span>
+        <span class="floor-heart fh-2">♥</span>
+        <span class="floor-heart fh-3">♥</span>
+      </div>
+
+      <!-- Footer Arcade Credits -->
+      <div class="flex justify-between items-center text-[10px] text-purple-900/70 font-mono mt-3 px-2">
+        <span>MOTION LAB ARCADE</span>
+        <span>@gusti.creative</span>
+      </div>
+
+    </div>
+
+    <!-- Action Spin Button Below -->
+    <div class="max-w-md mx-auto px-4 mt-6 text-center relative z-20">
+      <button id="gacha-spin-btn" class="w-full py-3.5 bg-gradient-to-r from-pink-400 via-purple-500 to-indigo-500 hover:from-pink-300 hover:to-indigo-400 text-white font-pixel text-xs sm:text-sm rounded-xl border-2 border-purple-950 shadow-[4px_4px_0_#3b0764] active:translate-x-1 active:translate-y-1 transition">
+        ★ TURN CRANK FOR SURPRISE MV ★
+      </button>
+    </div>
+
+    <!-- Floating Interactive Quotes, Notes & Speech Bubbles (Exact Reference 1 Love Notes) -->
+    <!-- 1. Top Left Floating Speech Bubble -->
+    <div class="draggable-asset gacha-float-bubble bubble-purple hidden md:block" data-draggable="true" data-base-transform="rotate(-6deg)" style="top: 14%; left: 8%;">
+      <div class="bubble-tag">QUOTE ♡</div>
+      <p class="font-sans font-bold text-xs text-purple-950 leading-snug">"You are worthy of love as a whole"</p>
+    </div>
+
+    <!-- 2. Top Right Floating Speech Bubble -->
+    <div class="draggable-asset gacha-float-bubble bubble-pink hidden md:block" data-draggable="true" data-base-transform="rotate(6deg)" style="top: 18%; right: 8%;">
+      <div class="bubble-tag">SURPRISE ★</div>
+      <p class="font-sans font-bold text-xs text-pink-950 leading-snug">"Hold click on machine to shake!"</p>
+    </div>
+
+    <!-- 3. Mid Left Floating Note Card -->
+    <div class="draggable-asset gacha-float-card card-cream hidden sm:block" data-draggable="true" data-base-transform="rotate(8deg)" style="top: 42%; left: 7%;">
+      <div class="card-pin">📌</div>
+      <div class="font-pixel text-[10px] text-pink-600 mb-0.5">SWEET FORTUNE</div>
+      <p class="text-xs font-bold text-purple-950 leading-tight">Turn crank for a surprise MV</p>
+      <div class="text-[9px] text-purple-500 font-mono mt-1 font-semibold">100% Guaranteed Hit ★</div>
+    </div>
+
+    <!-- 4. Mid Right Floating Speech Bubble -->
+    <div class="draggable-asset gacha-float-bubble bubble-cream hidden sm:block" data-draggable="true" data-base-transform="rotate(-8deg)" style="top: 45%; right: 6%;">
+      <div class="bubble-tag">AFFIRMATION ♡</div>
+      <p class="font-sans font-bold text-xs text-purple-950 leading-snug">"Take what you need today ♡"</p>
+    </div>
+
+    <!-- 5. Bottom Left Floating Pill Badge -->
+    <div class="draggable-asset gacha-float-pill pill-lavender hidden sm:block" data-draggable="true" data-base-transform="rotate(-4deg)" style="bottom: 12%; left: 6%;">
+      <span class="font-pixel text-[10px] text-purple-950 font-bold">🌸 100 COIN READY // PULL</span>
+    </div>
+
+    <!-- 6. Bottom Right Floating Note Card -->
+    <div class="draggable-asset gacha-float-card card-yellow hidden sm:block" data-draggable="true" data-base-transform="rotate(5deg)" style="bottom: 10%; right: 8%;">
+      <div class="card-pin">⭐</div>
+      <div class="font-pixel text-[10px] text-amber-900 mb-0.5">SSR RATE UP ★★★★★</div>
+      <p class="text-xs font-bold text-purple-950 leading-tight"><span id="gacha-works-count">4</span> Retro Motion Works Pool</p>
+    </div>
+
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- LIVE COMMISSION WAITLIST MODAL                                         -->
+  <!-- ===================================================================== -->
+  <div id="nav-waitlist-modal" class="retro-modal-overlay hidden">
+    <div class="relative w-full max-w-lg bg-gradient-to-b from-[#1f1035] via-[#140a24] to-[#0c0517] border-4 border-[#ff71ce] rounded-3xl p-6 sm:p-7 shadow-[0_20px_60px_rgba(0,0,0,0.9),0_0_35px_rgba(255,113,206,0.35)] text-white">
+      
+      <!-- Modal Header -->
+      <div class="flex items-center justify-between border-b-2 border-dashed border-pink-500/40 pb-4 mb-4">
+        <div class="flex items-center gap-2.5">
+          <span class="text-2xl">📋</span>
+          <div>
+            <h3 class="font-['Chubby_Gum',Fredoka,sans-serif] text-lg sm:text-xl text-white font-bold tracking-wide">
+              COMMISSION WAITLIST
+            </h3>
+            <p id="waitlist-year-subtitle" class="text-[10px] font-mono text-pink-300">QUEUE & PRODUCTION PIPELINE</p>
+          </div>
+        </div>
+        <button id="waitlist-close-btn" class="w-8 h-8 rounded-full bg-pink-500 hover:bg-pink-400 text-white font-bold text-sm flex items-center justify-center shadow-[2px_2px_0_#000] active:scale-95 transition cursor-pointer">
+          ✕
+        </button>
+      </div>
+
+      <!-- Live Status Pill -->
+      <div id="waitlist-status-banner" class="bg-black/60 border border-emerald-500/50 rounded-2xl p-3 mb-4 flex items-center justify-between gap-2">
+        <div class="flex items-center gap-2">
+          <span class="w-3 h-3 rounded-full bg-emerald-400 animate-ping"></span>
+          <span id="waitlist-status-text" class="font-mono font-bold text-xs text-emerald-300">STATUS: OPEN FOR COMMISSIONS</span>
+        </div>
+        <span id="waitlist-slots-pill" class="bg-emerald-500/20 text-emerald-300 font-mono text-[10px] px-2.5 py-1 rounded-full border border-emerald-400/40 font-bold">
+          5/5 SLOTS OPEN
+        </span>
+      </div>
+
+      <!-- Queue Slots List (Dynamically Synced from Supabase commissions) -->
+      <div class="mb-5">
+        <div class="text-[11px] font-mono font-bold text-purple-300 uppercase tracking-wider mb-2">
+          ✦ CURRENT PRODUCTION QUEUE:
+        </div>
+        <div id="waitlist-queue-list" class="space-y-2">
+          <!-- Hydrated by src/modules/modals.ts -->
+        </div>
+      </div>
+
+      <!-- Turnaround & Info -->
+      <div class="bg-black/40 border border-white/10 rounded-xl p-3 mb-4 text-[11px] text-zinc-300 space-y-1">
+        <div class="flex justify-between font-mono">
+          <span class="text-zinc-400">⚡ Estimated Turnaround:</span>
+          <span class="text-pink-300 font-bold">1 - 3 Weeks</span>
+        </div>
+        <div class="flex justify-between font-mono">
+          <span class="text-zinc-400">🎬 Scope:</span>
+          <span class="text-cyan-300 font-bold">MV, 3D Motion, Kinetic Typo</span>
+        </div>
+      </div>
+
+      <!-- CTA Button to Contact -->
+      <div class="flex items-center gap-3">
+        <button id="waitlist-to-contact-btn" class="flex-1 py-3 px-4 bg-gradient-to-r from-pink-500 to-purple-600 hover:from-pink-400 hover:to-purple-500 text-white font-['Space_Grotesk',sans-serif] font-bold text-xs sm:text-sm rounded-xl border-2 border-black shadow-[3px_3px_0_#000] active:translate-x-0.5 active:translate-y-0.5 transition flex items-center justify-center gap-2 cursor-pointer">
+          <span>💌</span> BOOK A SLOT VIA CONTACT
+        </button>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- DIRECT CONTACT & INQUIRIES MODAL                                       -->
+  <!-- ===================================================================== -->
+  <div id="nav-contact-modal" class="retro-modal-overlay hidden">
+    <div class="relative w-full max-w-md bg-gradient-to-b from-[#1b0d2f] via-[#120720] to-[#0a0414] border-4 border-[#38bdf8] rounded-3xl p-6 sm:p-7 shadow-[0_20px_60px_rgba(0,0,0,0.9),0_0_35px_rgba(56,189,248,0.35)] text-white">
+      
+      <!-- Modal Header -->
+      <div class="flex items-center justify-between border-b-2 border-dashed border-cyan-500/40 pb-4 mb-4">
+        <div class="flex items-center gap-2.5">
+          <span class="text-2xl">💌</span>
+          <div>
+            <h3 class="font-['Chubby_Gum',Fredoka,sans-serif] text-lg sm:text-xl text-white font-bold tracking-wide">
+              CONTACT ME
+            </h3>
+            <p class="text-[10px] font-mono text-cyan-300">DIRECT INQUIRIES & COMMISSIONS</p>
+          </div>
+        </div>
+        <button id="contact-close-btn" class="w-8 h-8 rounded-full bg-cyan-500 hover:bg-cyan-400 text-black font-bold text-sm flex items-center justify-center shadow-[2px_2px_0_#000] active:scale-95 transition cursor-pointer">
+          ✕
+        </button>
+      </div>
+
+      <p class="text-xs text-zinc-300 mb-4 leading-relaxed">
+        Ready to bring your Music Video, 3D character motion, or kinetic typography to life? Send an inquiry directly or reach out through social channels!
+      </p>
+
+      <!-- Direct Email Card with Copy Button -->
+      <div class="bg-black/60 border border-cyan-500/40 rounded-2xl p-4 mb-4">
+        <div class="text-[10px] font-mono text-cyan-400 font-bold uppercase tracking-wider mb-1">
+          ✦ DIRECT INQUIRY EMAIL:
+        </div>
+        <div class="flex items-center justify-between gap-2">
+          <span id="contact-email-text" class="font-mono text-xs sm:text-sm font-bold text-white select-all truncate">
+            gustinishfiansyah61@gmail.com
+          </span>
+          <button id="copy-email-btn" class="px-3 py-1 bg-cyan-500 hover:bg-cyan-400 text-black font-mono font-bold text-[10px] rounded-lg transition active:scale-95 shadow cursor-pointer shrink-0">
+            COPY
+          </button>
+        </div>
+      </div>
+
+      <!-- Socials Quick Connect (Hydrated from Supabase site_settings) -->
+      <div class="space-y-2 mb-5">
+        <div class="text-[10px] font-mono text-purple-300 uppercase tracking-wider">
+          ✦ SOCIAL CHANNELS:
+        </div>
+        <div id="contact-socials-grid" class="grid grid-cols-2 gap-2">
+          <!-- Hydrated by src/modules/modals.ts -->
+        </div>
+      </div>
+
+      <!-- Action Button -->
+      <a id="contact-mailto-cta" href="mailto:gustinishfiansyah61@gmail.com?subject=Motion%20Video%20Commission%20Inquiry" class="w-full py-3 bg-gradient-to-r from-cyan-400 to-teal-500 hover:from-cyan-300 hover:to-teal-400 text-black font-['Space_Grotesk',sans-serif] font-extrabold text-xs sm:text-sm rounded-xl border-2 border-black shadow-[3px_3px_0_#000] active:translate-x-0.5 active:translate-y-0.5 transition flex items-center justify-center gap-2">
+        <span>🚀</span> OPEN MAIL APP NOW
+      </a>
+
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- CRYSTAL-CLEAR VIDEO MODAL (NO SCANLINES / 1080p HD THEATER)           -->
+  <!-- ===================================================================== -->
+  <div id="retro-video-modal" class="retro-modal-overlay hidden">
+    <div class="retro-modal-shell">
+      <div class="bg-zinc-900 px-4 py-3 border-b border-white/10 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+          <span class="font-sans font-bold text-xs text-white">MV PLAYER // CRYSTAL CLEAR 1080p</span>
+        </div>
+        <button id="modal-close-btn" class="text-zinc-400 hover:text-white font-sans font-bold text-xs px-2.5 py-1 bg-zinc-800 rounded transition">
+          [✕ ESC]
+        </button>
+      </div>
+      <div class="p-4 sm:p-6 bg-zinc-950">
+        <div id="modal-player-box" class="w-full mb-4">
+          <!-- Injected by JS iframe (clean, high def, no scanline overlay) -->
+        </div>
+        <div class="flex flex-wrap items-start justify-between gap-4">
+          <div>
+            <h3 id="modal-title" class="font-sans font-extrabold text-lg sm:text-xl text-white mb-1">
+              Project Title
+            </h3>
+            <p id="modal-artist" class="font-sans font-semibold text-sm text-pink-400 mb-2">
+              Artist & Subtitle
+            </p>
+            <div id="modal-meta" class="flex flex-wrap gap-2 mb-3">
+              <!-- Meta pills -->
+            </div>
+          </div>
+          <a id="modal-yt-link" href="#" target="_blank" rel="noopener noreferrer" class="px-4 py-2 bg-red-600 hover:bg-red-500 text-white font-sans font-bold text-xs rounded flex items-center gap-2 transition">
+            <span>▶</span> OPEN ON YOUTUBE
+          </a>
+        </div>
+        <p id="modal-desc" class="text-xs sm:text-sm text-zinc-300 bg-zinc-900 p-3 rounded border border-white/10 mb-3">
+          Description
+        </p>
+        <div id="modal-tags" class="flex flex-wrap gap-1.5">
+          <!-- Tags chips -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Vite Entry Script -->
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>

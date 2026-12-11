@@ -1,0 +1,2370 @@
+@import "tailwindcss";
+
+/* ==========================================================================
+   USER CUSTOM FONTS (Chubby Gum, Big Gummy, Puffy Kloky, Coffee Terrace)
+   ========================================================================== */
+@font-face {
+  font-family: 'Chubby Gum';
+  src: url('/assets/fonts/ChubbyGum.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Big Gummy';
+  src: url('/assets/fonts/BigGummy.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Puffy Kloky';
+  src: url('/assets/fonts/PuffyKloky.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'Coffee Terrace';
+  src: url('/assets/fonts/CoffeeTerrace.otf') format('opentype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+/* ==========================================================================
+   GLOBAL RESET & BUBBLY STICKER FONTS (Images 1 & 2 Aesthetic)
+   ========================================================================== */
+@layer base {
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background-color: #0c0714;
+    color: #f3f4f6;
+    font-family: 'Space Grotesk', -apple-system, BlinkMacSystemFont, sans-serif;
+    overflow-x: hidden;
+    user-select: none;
+  }
+}
+
+.font-pixel {
+  font-family: 'Press Start 2P', monospace;
+}
+
+.font-vt {
+  font-family: 'Space Grotesk', -apple-system, sans-serif;
+}
+
+.font-script {
+  font-family: 'Coffee Terrace', 'Caveat', cursive;
+}
+
+.font-bubbly {
+  font-family: 'Chubby Gum', 'Fredoka', cursive, sans-serif;
+}
+
+.font-gummy {
+  font-family: 'Big Gummy', 'Fredoka', cursive, sans-serif;
+}
+
+.font-gencity {
+  font-family: 'Space Grotesk', sans-serif;
+}
+
+.font-coffee {
+  font-family: 'Coffee Terrace', 'Caveat', cursive;
+}
+
+.font-hand {
+  font-family: 'Coffee Terrace', 'Caveat', cursive;
+}
+
+/* Kawaii 3D Puffy Sticker Typography ("STAR of the SHOW" / "SUPER ROCK LOVE") */
+.puffy-sticker-title {
+  font-family: 'Chubby Gum', 'Fredoka', 'Titan One', cursive, sans-serif;
+  font-weight: normal;
+  color: #261f33;
+  display: inline-block;
+  line-height: 1.15;
+  text-shadow:
+    -3px -3px 0 #ffffff,
+    3px -3px 0 #ffffff,
+    -3px 3px 0 #ffffff,
+    3px 3px 0 #ffffff,
+    -5px 0px 0 #ffffff,
+    5px 0px 0 #ffffff,
+    0px -5px 0 #ffffff,
+    0px 5px 0 #ffffff,
+    -4px 5px 0 #ffffff,
+    4px 5px 0 #ffffff,
+    0px 6px 0 rgba(255, 182, 193, 0.95),
+    0px 14px 22px rgba(236, 72, 153, 0.45);
+  letter-spacing: 0.02em;
+}
+
+.sticker-pink-script {
+  font-family: 'Coffee Terrace', 'Caveat', cursive;
+  font-size: 1.05em;
+  color: #ff5ba7;
+  display: inline-block;
+  transform: rotate(-10deg) translateY(-3px);
+  margin: 0 6px;
+  text-shadow:
+    -2px -2px 0 #ffffff,
+    2px -2px 0 #ffffff,
+    -2px 2px 0 #ffffff,
+    2px 2px 0 #ffffff,
+    0px 0px 14px rgba(255, 91, 167, 0.85);
+}
+
+.kawaii-pill-badge {
+  background: #ffffff;
+  color: #2e263d;
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 800;
+  padding: 4px 14px;
+  border-radius: 9999px;
+  border: 2px solid #ff71ce;
+  box-shadow: 0 4px 0 #ff71ce, 0 8px 15px rgba(255, 113, 206, 0.3);
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* Universal Draggable Asset Styling */
+.draggable-asset {
+  cursor: grab !important;
+  user-select: none !important;
+  touch-action: none !important;
+  transition: filter 0.2s ease, transform 0.15s ease-out;
+}
+
+.draggable-asset:hover {
+  filter: drop-shadow(0 0 16px rgba(255, 255, 255, 0.6));
+}
+
+.draggable-asset:active {
+  cursor: grabbing !important;
+  filter: drop-shadow(0 0 25px #ff71ce);
+}
+
+/* ==========================================================================
+   TOP RETRO HUD NAV
+   ========================================================================== */
+.retro-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(12px);
+  background: rgba(13, 6, 20, 0.94);
+  border-bottom: 2px solid rgba(255, 113, 206, 0.4);
+}
+
+.nav-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 9999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #d1d5db;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  background: rgba(255, 255, 255, 0.05);
+  transition: all 0.2s ease;
+}
+
+.nav-pill:hover {
+  color: #fff;
+  border-color: #ff71ce;
+  background: rgba(255, 113, 206, 0.2);
+  box-shadow: 0 0 12px rgba(255, 113, 206, 0.4);
+}
+
+/* ==========================================================================
+   SECTION 1: PROFILE & KAWAII NEKO GAMING SUITE (COHESIVE WITH SECTION 2)
+   ========================================================================== */
+.ref4-stage-wrapper {
+  background-color: #ffd8e4;
+  background-image:
+    radial-gradient(#ffadc6 18%, transparent 19%),
+    radial-gradient(#ffadc6 18%, transparent 19%);
+  background-size: 38px 38px;
+  background-position: 0 0, 19px 19px;
+  padding: 2.5rem 1rem 3.5rem;
+  border-bottom: 8px solid #ff71ce;
+  position: relative;
+  overflow: hidden;
+}
+
+.ref4-exact-canvas {
+  max-width: 1080px;
+  min-height: 620px;
+  margin: 1rem auto 0;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Industrial black pole removed for clean, cohesive kawaii aesthetic */
+.ref4-black-pole {
+  display: none !important;
+}
+
+/* Cohesive 2-Column Desk Dock (Console on Left, Studio Note on Right) */
+.profile-core-dock {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 2.25rem;
+  width: 100%;
+  max-width: 900px;
+  z-index: 10;
+  position: relative;
+}
+
+/* 1. Kawaii Neko Pastel Handheld Console */
+.kawaii-avatar-console {
+  width: 290px;
+  height: 360px;
+  background: #fbf5ff;
+  border: 4px solid #322435;
+  border-radius: 40px;
+  box-shadow:
+    0 18px 36px rgba(244, 114, 182, 0.4),
+    6px 8px 0 #322435,
+    inset 0 2px 4px rgba(255, 255, 255, 0.9);
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px 14px;
+  transition: transform 0.2s ease;
+}
+
+/* Cute 3D Neko (Cat) Ears */
+.neko-ear {
+  position: absolute;
+  top: -22px;
+  width: 42px;
+  height: 34px;
+  background: #fbf5ff;
+  border: 4px solid #322435;
+  border-bottom: none;
+  border-radius: 50% 50% 0 0 / 75% 75% 0 0;
+  z-index: 0;
+}
+
+.neko-ear-left {
+  left: 30px;
+  transform: rotate(-18deg);
+}
+
+.neko-ear-right {
+  right: 30px;
+  transform: rotate(18deg);
+}
+
+.neko-ear-inner {
+  width: 20px;
+  height: 18px;
+  background: #f472b6;
+  border-radius: 50% 50% 0 0;
+  margin: 6px auto 0;
+}
+
+.console-top-strip {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 4px 6px;
+  border-bottom: 2px dashed #f472b6;
+  margin-bottom: 8px;
+  position: relative;
+  z-index: 2;
+}
+
+.console-screen-bezel {
+  width: 100%;
+  height: 220px;
+  background: #201335;
+  border-radius: 20px;
+  border: 3.5px solid #322435;
+  overflow: hidden;
+  position: relative;
+  box-shadow: inset 0 4px 12px rgba(0, 0, 0, 0.6);
+  z-index: 2;
+}
+
+.console-screen-bezel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.console-bottom-controls {
+  width: 100%;
+  margin-top: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 6px;
+  position: relative;
+  z-index: 2;
+}
+
+/* 2. Kawaii Neko Studio Card (Inspired by Ruby's About Paper & Reference 2) */
+.neko-about-card {
+  flex: 1;
+  max-width: 500px;
+  background: #1c0e30;
+  border: 3.5px solid #ff71ce;
+  border-radius: 28px;
+  box-shadow: 6px 8px 0 #322435;
+  padding: 20px 24px;
+  position: relative;
+  color: #ffffff;
+  z-index: 10;
+}
+
+.neko-about-titlebar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1.5px dashed rgba(255, 113, 206, 0.4);
+  padding-bottom: 8px;
+  margin-bottom: 12px;
+}
+
+.neko-pill-chip {
+  background: rgba(255, 113, 206, 0.15);
+  border: 1.5px solid #ff71ce;
+  color: #fce7f3;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 9999px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Tape-style social buttons (Inspired by Ruby Reference) */
+.tape-social-btn {
+  background: #ffffff;
+  color: #24133b;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 800;
+  font-size: 0.75rem;
+  padding: 5px 13px;
+  border-radius: 4px;
+  border: 2px solid #322435;
+  box-shadow: 3px 3px 0 #322435;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.15s ease;
+  text-decoration: none;
+}
+
+.tape-social-btn:hover {
+  background: #ff71ce;
+  color: #ffffff;
+  transform: translateY(-2px) rotate(-1deg);
+  box-shadow: 4px 5px 0 #322435;
+}
+
+/* Commission Status Pill Card */
+.kawaii-status-card {
+  background: #fffcf7;
+  border: 3.5px solid #322435;
+  border-radius: 9999px;
+  padding: 7px 18px;
+  box-shadow: 0 5px 0 #ff71ce, 3px 6px 0 #322435;
+  text-align: center;
+  cursor: pointer;
+  user-select: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  width: 100%;
+}
+
+.kawaii-status-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 7px 0 #ff71ce, 3px 8px 0 #322435;
+}
+
+/* Retro CAT.EXE Window (Direct from Image 4!) */
+.retro-cat-window {
+  width: 200px;
+  background: #190e28;
+  border: 3px solid #322435;
+  border-radius: 12px;
+  box-shadow: 5px 5px 0 #322435;
+  overflow: hidden;
+  user-select: none;
+}
+
+.retro-cat-titlebar {
+  background: #ff71ce;
+  padding: 4px 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 2px solid #322435;
+}
+
+/* Draggable Kawaii Perimeter Gadgets (Spaced & Non-Overlapping) */
+
+/* 1. Retro Gamepad with Cat Paw */
+.ref4-drag-gamepad {
+  position: absolute;
+  top: 15px;
+  left: -15px;
+  width: 170px;
+  z-index: 22;
+}
+
+/* 2. Kawaii Clapperboard with Sleeping Cat */
+.ref4-drag-dose {
+  position: absolute;
+  top: 5px;
+  right: 15px;
+  width: 215px;
+  z-index: 20;
+}
+
+/* 3. Pastel Floppy Disk */
+.ref4-drag-id123 {
+  position: absolute;
+  bottom: 35px;
+  left: -20px;
+  width: 115px;
+  z-index: 24;
+}
+
+/* 4. Winged Angel Cat Mascot Charm */
+.ref4-drag-archery {
+  position: absolute;
+  top: 150px;
+  right: -25px;
+  width: 120px;
+  z-index: 25;
+}
+
+/* 5. Scrabble Letter Tiles */
+.ref4-drag-roundabout {
+  position: absolute;
+  bottom: 8px;
+  left: 80px;
+  z-index: 23;
+}
+
+/* 6. Retro CAT.EXE Window (Bottom Right) */
+.ref4-drag-catexe {
+  position: absolute;
+  bottom: 12px;
+  right: -10px;
+  z-index: 26;
+}
+
+/* 7. Floating Smooth Stars */
+.ref4-drag-tri-yellow {
+  position: absolute;
+  top: 130px;
+  left: 20px;
+  width: 36px;
+  height: 36px;
+  z-index: 21;
+}
+
+.ref4-drag-tri-cyan {
+  position: absolute;
+  bottom: 100px;
+  right: 15px;
+  width: 34px;
+  height: 34px;
+  z-index: 21;
+}
+
+/* ==========================================================================
+   PURE FLOATING CASSETTE LIGHTBOX PLAYER (NO WHITE BG / SLEEK FIXED SHAPE)
+   ========================================================================== */
+.hama-fullscreen-player-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  background: rgba(10, 4, 20, 0.84);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  color: #1f2937;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem 1rem;
+  animation: playerBackdropFade 0.3s ease-out;
+}
+
+@keyframes playerBackdropFade {
+  0% {
+    opacity: 0;
+  }
+
+  100% {
+    opacity: 1;
+  }
+}
+
+.hama-floating-top-controls {
+  width: 100%;
+  max-width: 860px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+  z-index: 50;
+}
+
+.hama-floating-btn {
+  background: rgba(255, 255, 255, 0.92);
+  color: #1f2937;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 800;
+  font-size: 0.8rem;
+  padding: 8px 18px;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.hama-floating-btn:hover {
+  background: #ffffff;
+  color: #ec4899;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(236, 72, 153, 0.4);
+}
+
+.hama-floating-close-btn {
+  background: #ef4444;
+  color: #ffffff;
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 800;
+  font-size: 0.82rem;
+  padding: 8px 18px;
+  border-radius: 9999px;
+  border: 2px solid #ffffff;
+  box-shadow: 0 4px 14px rgba(239, 68, 68, 0.45);
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.hama-floating-close-btn:hover {
+  background: #dc2626;
+  transform: translateY(-2px) scale(1.05);
+}
+
+.hama-floating-badge {
+  color: #ffffff;
+  font-family: 'Fredoka', 'Space Grotesk', sans-serif;
+  font-weight: 800;
+  font-size: 1rem;
+  letter-spacing: 0.05em;
+  background: rgba(255, 255, 255, 0.14);
+  padding: 6px 20px;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+/* Floating Cassette & Spines Stage (3-Column Layout: Left Sticker Badge | Cassette | Right Spines) */
+.hama-floating-cassette-stage {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  width: 100%;
+  max-width: 1200px;
+  padding: 1rem 1.5rem;
+}
+
+@media (max-width: 1024px) {
+  .hama-floating-cassette-stage {
+    flex-wrap: wrap;
+    gap: 1.75rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .hama-floating-cassette-stage {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+}
+
+/* ==========================================================================
+   LEFT FLOATING STICKER BADGE CARD ("STAR OF THE SHOW" KAWAII DIE-CUT STICKER)
+   ========================================================================== */
+.hama-left-sticker-card {
+  width: 100%;
+  max-width: 275px;
+  flex-shrink: 0;
+  position: relative;
+  z-index: 25;
+  transform: rotate(-5deg);
+  transition: transform 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.hama-left-sticker-card:hover {
+  transform: rotate(-2deg) scale(1.03);
+}
+
+.sticker-die-cut-body {
+  background: linear-gradient(145deg, #fff5f8 0%, #ffe4ec 55%, #fed7e2 100%);
+  border: 4px solid #ffffff;
+  border-radius: 26px;
+  padding: 16px 18px;
+  box-shadow:
+    0 14px 32px rgba(0, 0, 0, 0.35),
+    0 2px 0 rgba(255, 255, 255, 0.9) inset,
+    0 0 0 2px rgba(244, 114, 182, 0.4);
+  position: relative;
+  overflow: hidden;
+}
+
+.sticker-die-cut-body::before {
+  content: '♡   ♡       ♡   ♡';
+  position: absolute;
+  top: 4px;
+  right: 12px;
+  font-size: 11px;
+  color: rgba(244, 114, 182, 0.3);
+  letter-spacing: 5px;
+  pointer-events: none;
+}
+
+.sticker-pill-category {
+  background: #ff5ba7;
+  color: #ffffff;
+  font-family: 'Fredoka', sans-serif;
+  font-weight: 800;
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  padding: 3px 12px;
+  border-radius: 9999px;
+  border: 2px solid #ffffff;
+  box-shadow: 0 2px 6px rgba(255, 91, 167, 0.4);
+  text-transform: uppercase;
+}
+
+.sticker-pill-code {
+  background: #1e1b4b;
+  color: #38bdf8;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 0.62rem;
+  padding: 3px 8px;
+  border-radius: 9999px;
+  border: 1px solid rgba(56, 189, 248, 0.4);
+}
+
+.sticker-title-area {
+  margin: 10px 0 6px;
+  min-height: 54px;
+  display: flex;
+  align-items: center;
+}
+
+.hama-left-sticker-card .puffy-sticker-title {
+  font-family: 'Chubby Gum', 'Fredoka', cursive, sans-serif;
+  font-size: 1.35rem;
+  line-height: 1.18;
+  color: #261f33;
+  word-break: break-word;
+  text-shadow:
+    -2px -2px 0 #ffffff,
+    2px -2px 0 #ffffff,
+    -2px 2px 0 #ffffff,
+    2px 2px 0 #ffffff,
+    -4px 0px 0 #ffffff,
+    4px 0px 0 #ffffff,
+    0px -4px 0 #ffffff,
+    0px 4px 0 #ffffff,
+    0px 4px 0 rgba(255, 182, 193, 0.95),
+    0px 8px 16px rgba(236, 72, 153, 0.35);
+}
+
+.sticker-artist-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 12px;
+}
+
+.sticker-artist-text {
+  font-family: 'Fredoka', 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  font-size: 0.85rem;
+  color: #4a044e;
+  letter-spacing: 0.02em;
+}
+
+.sticker-bottom-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 10px;
+  border-top: 2px dashed #fbcfe8;
+}
+
+.sticker-status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 0.68rem;
+  font-weight: 800;
+  color: #be185d;
+  background: #ffffff;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  border: 1px solid #f472b6;
+  box-shadow: 0 2px 4px rgba(244, 114, 182, 0.2);
+}
+
+.status-pulse-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ec4899;
+  display: inline-block;
+  animation: pulseDot 1.5s infinite;
+}
+
+@keyframes pulseDot {
+  0% { transform: scale(0.9); opacity: 0.7; }
+  50% { transform: scale(1.3); opacity: 1; }
+  100% { transform: scale(0.9); opacity: 0.7; }
+}
+
+.sticker-hearts {
+  color: #f472b6;
+  font-size: 0.85rem;
+  letter-spacing: 2px;
+}
+
+/* ==========================================================================
+   DIRECTIONAL CASSETTE ANIMATIONS (In: Left-to-Right | Out: Right-to-Left)
+   ========================================================================== */
+/* Entrance Animation: Slide & Rotate IN from Left to Right (Modal Open) */
+@keyframes cassetteEnterFromLeft {
+  0% {
+    opacity: 0;
+    transform: translate3d(-300px, 45px, 0) rotate(-28deg) scale(0.8);
+    filter: blur(4px);
+  }
+
+  65% {
+    opacity: 1;
+    transform: translate3d(14px, -8px, 0) rotate(-11deg) scale(1.02);
+    filter: blur(0);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) rotate(-13deg) scale(1);
+    filter: blur(0);
+  }
+}
+
+.cassette-enter-from-left {
+  animation: cassetteEnterFromLeft 0.6s cubic-bezier(0.2, 0.95, 0.35, 1) forwards !important;
+}
+
+/* Exit Animation: Slide & Rotate OUT to Left (Next Cassette Pressed) */
+@keyframes cassetteExitToLeft {
+  0% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) rotate(-13deg) scale(1);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translate3d(-320px, -35px, 0) rotate(-28deg) scale(0.82);
+  }
+}
+
+.cassette-exit-to-left {
+  animation: cassetteExitToLeft 0.24s ease-in forwards !important;
+}
+
+/* Arriving Animation: Slide & Rotate IN from Right to Center (New Cassette In) */
+@keyframes cassetteEnterFromRight {
+  0% {
+    opacity: 0;
+    transform: translate3d(320px, 35px, 0) rotate(2deg) scale(0.82);
+  }
+
+  70% {
+    opacity: 1;
+    transform: translate3d(-10px, -5px, 0) rotate(-15deg) scale(1.02);
+  }
+
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0) rotate(-13deg) scale(1);
+  }
+}
+
+.cassette-enter-from-right {
+  animation: cassetteEnterFromRight 0.38s cubic-bezier(0.18, 0.89, 0.32, 1.28) forwards !important;
+}
+
+.hama-float-sticker {
+  position: absolute;
+  z-index: 30;
+  font-size: 2.2rem;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.3));
+}
+
+.sticker-note {
+  top: -20px;
+  left: 160px;
+  font-size: 2.6rem;
+}
+
+.sticker-avocado {
+  bottom: -20px;
+  left: 240px;
+  font-size: 2.4rem;
+}
+
+.sticker-eggplant {
+  bottom: 40px;
+  left: 20px;
+  font-size: 2.3rem;
+}
+
+.sticker-new-bubble {
+  top: 70px;
+  left: 0px;
+  background: #f97316;
+  color: #fff;
+  font-weight: 800;
+  font-size: 0.75rem;
+  padding: 3px 10px;
+  border-radius: 9999px;
+  box-shadow: 0 2px 6px rgba(249, 115, 22, 0.4);
+}
+
+/* FIXED SLEEK CASSETTE BODY (SAME SHAPE BEFORE & DURING 16:9 PLAYBACK) */
+.hama-cassette-body-3d {
+  width: 100%;
+  max-width: 620px;
+  background: #f1f3f6;
+  border-radius: 20px;
+  border: 1px solid #d5d9e0;
+  box-shadow:
+    -18px 28px 45px rgba(0, 0, 0, 0.4),
+    0 4px 12px rgba(0, 0, 0, 0.15),
+    inset 0 1px 2px rgba(255, 255, 255, 0.8);
+  padding: 16px 18px 18px;
+  position: relative;
+  transform: rotate(-13deg);
+  transition: transform 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  cursor: pointer;
+}
+
+.hama-cassette-body-3d:hover {
+  transform: rotate(-13deg) scale(1.02);
+}
+
+.hama-cassette-body-3d.level-view {
+  transform: rotate(0deg) !important;
+}
+
+.hama-cassette-body-3d.level-view:hover {
+  transform: rotate(0deg) scale(1.02) !important;
+}
+
+.cassette-flip-anim {
+  animation: cassetteFlip 0.45s ease-out;
+}
+
+@keyframes cassetteFlip {
+  0% {
+    transform: rotate(-13deg) translateY(0);
+  }
+
+  50% {
+    transform: rotate(-8deg) translateY(-25px);
+    opacity: 0.8;
+  }
+
+  100% {
+    transform: rotate(-13deg) translateY(0);
+    opacity: 1;
+  }
+}
+
+.cas-screw {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #cbd5e1;
+  border: 1px solid #94a3b8;
+  box-shadow: inset 1px 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+.screw-tl {
+  top: 10px;
+  left: 10px;
+}
+
+.screw-tr {
+  top: 10px;
+  right: 10px;
+}
+
+.screw-bl {
+  bottom: 10px;
+  left: 10px;
+}
+
+.screw-br {
+  bottom: 10px;
+  right: 10px;
+}
+
+/* White Label Sheet */
+.hama-label-sheet {
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+  padding: 12px 16px;
+  box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.04);
+}
+
+.cassette-floating-title-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 10px 16px 26px;
+  background: linear-gradient(to bottom, rgba(0, 0, 0, 0.78) 0%, rgba(0, 0, 0, 0.35) 60%, transparent 100%);
+  z-index: 30;
+  pointer-events: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top-left-radius: 8px;
+  border-top-right-radius: 8px;
+  transition: opacity 0.3s ease;
+}
+
+.cassette-script-title-text {
+  font-family: 'Coffee Terrace', 'Caveat', cursive;
+  font-size: 1.85rem;
+  line-height: 1.1;
+  color: #ffffff;
+  text-shadow:
+    0 2px 4px rgba(0, 0, 0, 0.95),
+    0 4px 14px rgba(0, 0, 0, 0.85);
+  letter-spacing: 0.02em;
+}
+
+@media (min-width: 640px) {
+  .cassette-script-title-text {
+    font-size: 2.2rem;
+  }
+}
+
+/* 16:9 TAPE WINDOW (Both Spools and Video are exactly 16:9 so shape NEVER changes!) */
+.hama-cassette-tape-window {
+  width: 100%;
+  aspect-ratio: 16/9;
+  background: #0f141c;
+  border-radius: 10px;
+  border: 2px solid #374151;
+  position: relative;
+  overflow: hidden;
+  box-shadow: inset 0 6px 14px rgba(0, 0, 0, 0.9);
+  margin: 6px 0 8px;
+}
+
+#cassette-video-embed-box {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 25;
+  background: #000;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+#cassette-video-embed-box iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
+
+.active-spinning-reel {
+  width: 58px;
+  height: 58px;
+  border-radius: 50%;
+  background: #ffffff;
+  border: 3px solid #000;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+}
+
+.active-spinning-reel.reels-active-spin {
+  animation: reelSpin 2s linear infinite;
+}
+
+@keyframes reelSpin {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.spool-teeth-center {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #111827;
+  border: 3px solid #000;
+  position: relative;
+}
+
+.spool-teeth-center::before,
+.spool-teeth-center::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  background: #ffffff;
+  transform: translate(-50%, -50%);
+}
+
+.spool-teeth-center::before {
+  width: 3px;
+  height: 24px;
+}
+
+.spool-teeth-center::after {
+  width: 24px;
+  height: 3px;
+}
+
+.holo-c90-badge {
+  display: inline-block;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 0.65rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #ff71ce, #01cdfe, #05ffa1, #fffb96);
+  background-size: 300% 300%;
+  animation: holoSheen 6s ease infinite;
+  color: #000;
+}
+
+@keyframes holoSheen {
+  0% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Dialogue Box & Lime Play Button */
+.hama-dialogue-box {
+  position: absolute;
+  bottom: -40px;
+  left: -20px;
+  background: rgba(17, 24, 39, 0.94);
+  backdrop-filter: blur(8px);
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  line-height: 1.4;
+  border-left: 4px solid #bef264;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  max-width: 320px;
+  z-index: 20;
+}
+
+.hama-lime-play-btn {
+  position: absolute;
+  bottom: -32px;
+  right: -10px;
+  background: #bef264;
+  color: #0f172a;
+  font-weight: 900;
+  font-size: 1.15rem;
+  padding: 10px 24px;
+  border-radius: 8px;
+  border: 2px solid #000;
+  box-shadow: 4px 4px 0 #000;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  z-index: 20;
+}
+
+.hama-lime-play-btn:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0 #000;
+  background: #a3e635;
+}
+
+/* Right Shelf Spines */
+.hama-right-shelf {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 100%;
+  max-width: 220px;
+}
+
+.hama-spines-flex {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 380px;
+  overflow-y: auto;
+  padding-right: 6px;
+  scrollbar-width: thin;
+  scrollbar-color: #bef264 rgba(0, 0, 0, 0.4);
+}
+.hama-spines-flex::-webkit-scrollbar {
+  width: 6px;
+}
+.hama-spines-flex::-webkit-scrollbar-track {
+  background: rgba(0, 0, 0, 0.4);
+  border-radius: 9999px;
+}
+.hama-spines-flex::-webkit-scrollbar-thumb {
+  background: #bef264;
+  border-radius: 9999px;
+}
+
+.hama-spine-tab {
+  border-radius: 6px;
+  padding: 10px 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border: 1px solid #cbd5e1;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.06);
+}
+
+.hama-spine-tab:hover {
+  transform: translateX(-4px);
+}
+
+.hama-spine-tab.spine-selected {
+  border: 2px solid #000;
+  box-shadow: 3px 3px 0 #000;
+}
+
+.spine-alert-bubble {
+  background: #ef4444;
+  color: #fff;
+  font-weight: 900;
+  font-size: 0.65rem;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.spine-code {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 0.75rem;
+}
+
+.spine-kanji {
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.hama-next-arrow-btn {
+  background: #bef264;
+  color: #000;
+  font-weight: 800;
+  font-size: 0.75rem;
+  padding: 6px 12px;
+  border-radius: 4px;
+  text-align: center;
+  cursor: pointer;
+  border: 1px solid #000;
+}
+
+/* ==========================================================================
+   SECTION 3: SWEET BOOM CRT WORLD 3D (PURE 3D ISOMETRIC STAGE)
+   ========================================================================== */
+.sweetboom-exact-stage {
+  background: linear-gradient(180deg, #ffd3e4 0%, #ffc0d8 50%, #ffb3ce 100%);
+  padding: 3rem 1.5rem 4.5rem;
+  border-top: 5px solid #ff70a6;
+  border-bottom: 6px solid #c084fc;
+  position: relative;
+  overflow: hidden;
+}
+
+.sweetboom-exact-stage::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: radial-gradient(circle, rgba(255, 255, 255, 0.45) 16%, transparent 17%);
+  background-size: 26px 26px;
+  pointer-events: none;
+  opacity: 0.6;
+}
+
+.sweetboom-top-bar {
+  max-width: 900px;
+  margin: 0 auto 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.sweetboom-diagonal-rainbow {
+  width: 48px;
+  height: 14px;
+  background: linear-gradient(90deg, #ff70a6, #38bdf8, #c084fc);
+  transform: skewX(-20deg);
+  border: 2px solid #322435;
+  border-radius: 2px;
+}
+
+.sweetboom-bunny-badge {
+  background: #ffffff;
+  color: #831843;
+  font-family: 'Space Grotesk', monospace;
+  font-weight: 800;
+  font-size: 0.85rem;
+  padding: 6px 16px;
+  border-radius: 9999px;
+  border: 3px solid #ff70a6;
+  box-shadow: 4px 4px 0 #ff8da7;
+}
+
+/* Scrabble / Crossword Chunky Letter Tiles from Image 3 */
+.scrabble-tile {
+  width: 42px;
+  height: 42px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 900;
+  font-size: 20px;
+  border-radius: 8px;
+  box-shadow: 0 5px 0 #1b131e, 0 8px 12px rgba(0, 0, 0, 0.25);
+  transition: transform 0.15s ease;
+  user-select: none;
+}
+
+.scrabble-tile:hover {
+  transform: translateY(-3px) scale(1.08);
+}
+
+.tile-charcoal {
+  background: #2d2435;
+  color: #ffffff;
+  border: 2px solid #3d3247;
+}
+
+.tile-pink {
+  background: #ff70a6;
+  color: #ffffff;
+  border: 2px solid #ff9ebb;
+}
+
+.tile-sub {
+  position: absolute;
+  bottom: 2px;
+  right: 4px;
+  font-size: 9px;
+  font-weight: 700;
+  opacity: 0.85;
+}
+
+/* Three.js Real 3D WebGL Canvas Container */
+.sweetboom-isometric-rack-container {
+  max-width: 1020px;
+  margin: 0 auto;
+  padding: 1rem 0 2rem;
+}
+
+#sweetboom-three-canvas-box::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    0deg,
+    rgba(0, 0, 0, 0.15) 0px,
+    rgba(0, 0, 0, 0.15) 2px,
+    transparent 2px,
+    transparent 4px
+  );
+  z-index: 15;
+  border-radius: 1.5rem;
+}
+
+#sweetboom-three-canvas-box canvas {
+  width: 100% !important;
+  height: 100% !important;
+  display: block;
+  cursor: pointer;
+}
+
+.sweetboom-stepped-staircase {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  transform: rotateX(50deg) rotateZ(-34deg) scale(0.9);
+  transform-style: preserve-3d;
+}
+
+.sweetboom-stair-step {
+  position: relative;
+  height: 90px;
+  transform-style: preserve-3d;
+}
+
+/* Ribbed Grooves of the Slot */
+.sweetboom-slot-ribs {
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(90deg,
+      #1b0e33,
+      #1b0e33 12px,
+      #0c0517 12px,
+      #0c0517 24px);
+  border-radius: 8px;
+  border: 2px solid #4a1d7c;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.8);
+}
+
+/* Standing 3D Cartridge Box */
+.sweetboom-cartridge-standing-box {
+  position: absolute;
+  top: -20px;
+  left: 20%;
+  width: 60%;
+  height: 110px;
+  background: #180d2e;
+  border: 3px solid var(--cartridge-accent, #ff007f);
+  border-radius: 10px;
+  transform-style: preserve-3d;
+  cursor: pointer;
+  box-shadow:
+    0 15px 30px rgba(0, 0, 0, 0.9),
+    0 0 20px rgba(255, 0, 127, 0.3);
+  transition: all 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  display: grid;
+  grid-template-columns: 80px 1fr;
+  overflow: hidden;
+  z-index: 10;
+}
+
+/* 3D Lift Out of Slot on Hover */
+.sweetboom-cartridge-standing-box:hover {
+  transform: translate3d(-35px, -55px, 60px) scale(1.06);
+  border-color: #00f5d4;
+  box-shadow:
+    0 25px 45px rgba(0, 0, 0, 0.95),
+    0 0 35px rgba(0, 245, 212, 0.7);
+}
+
+.cartridge-3d-top-face {
+  background: #251445;
+  padding: 8px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-right: 2px solid #3b1b61;
+}
+
+.cartridge-3d-front-artwork {
+  position: relative;
+  background: linear-gradient(135deg, #2b1154, #120626);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 10px 14px;
+}
+
+.cartridge-genre-tag {
+  align-self: flex-start;
+  font-size: 0.65rem;
+  font-weight: 800;
+  color: #00f5d4;
+  background: rgba(0, 245, 212, 0.15);
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/* Sweet Boom 4 Small Preview Windows on Purple Corner Plate (Exact Reference 2) */
+.sweetboom-corner-accent-panel {
+  position: absolute;
+  bottom: 12px;
+  right: 12px;
+  z-index: 25;
+  pointer-events: auto;
+}
+
+.sweetboom-corner-purple-plate {
+  position: absolute;
+  right: -8px;
+  bottom: -8px;
+  width: 290px;
+  height: 195px;
+  background: #7c25d3;
+  clip-path: polygon(25% 0%, 100% 0%, 100% 100%, 0% 100%);
+  border-radius: 8px;
+  z-index: 1;
+  box-shadow: 4px 4px 0 #000;
+}
+
+.sweetboom-4windows-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 125px);
+  gap: 8px;
+  position: relative;
+  z-index: 10;
+}
+
+.sweetboom-preview-window {
+  width: 125px;
+  border: 2px solid #000;
+  border-radius: 6px;
+  overflow: hidden;
+  background: #110e17;
+  box-shadow: 3px 3px 0 #000;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.sweetboom-preview-window:hover {
+  transform: translateY(-3px) scale(1.04);
+  box-shadow: 5px 5px 0 #ff2a85;
+}
+
+.sweetboom-preview-window:active {
+  transform: translateY(-1px) scale(0.98);
+}
+
+.sweetboom-preview-window .preview-win-header {
+  padding: 2px 6px;
+  font-size: 9px;
+  font-weight: 900;
+  letter-spacing: 0.05em;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  user-select: none;
+}
+
+.sweetboom-preview-window .preview-win-body {
+  height: 72px;
+  position: relative;
+  background: #000;
+  overflow: hidden;
+  border-top: 1px solid #221c2c;
+}
+
+.sweetboom-preview-window .preview-win-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.sweetboom-bottom-bar {
+  max-width: 900px;
+  margin: 1.5rem auto 0;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.sweetboom-designer-pill {
+  background: #000;
+  border: 2px solid #38bdf8;
+  padding: 4px 14px;
+  border-radius: 4px;
+}
+
+/* ==========================================================================
+   SECTION 4: GACHAPON MACHINE ARCADE (PURE 3D CRAFTED ASSET)
+   ========================================================================== */
+.gachapon-exact-stage {
+  background: linear-gradient(180deg, #f3e8ff 0%, #e9d5ff 50%, #d8bbff 100%);
+  padding: 3rem 1rem 5rem;
+  border-bottom: 8px solid #240046;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Floating Quotes, Speech Bubbles & Cards from Michelle Chen Reference */
+.gacha-float-bubble {
+  position: absolute;
+  max-width: 220px;
+  padding: 10px 16px;
+  border-radius: 20px;
+  border: 3px solid #3b0764;
+  box-shadow: 5px 5px 0 #3b0764;
+  cursor: grab;
+  z-index: 25;
+  transition: transform 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.gacha-float-bubble:hover {
+  transform: translateY(-4px) scale(1.05);
+}
+
+.bubble-purple {
+  background: #f5f3ff;
+  border-color: #581c87;
+  box-shadow: 4px 4px 0 #7e22ce;
+}
+
+.bubble-pink {
+  background: #fff1f2;
+  border-color: #9f1239;
+  box-shadow: 4px 4px 0 #be185d;
+}
+
+.bubble-cream {
+  background: #ffffff;
+  border-color: #3b0764;
+  box-shadow: 4px 4px 0 #3b0764;
+}
+
+.bubble-tag {
+  font-family: 'Space Grotesk', monospace;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  color: #a21caf;
+  margin-bottom: 2px;
+}
+
+.gacha-float-card {
+  position: absolute;
+  max-width: 210px;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 3px solid #3b0764;
+  cursor: grab;
+  z-index: 25;
+  box-shadow: 5px 5px 0 #3b0764;
+  transition: transform 0.2s ease;
+}
+
+.gacha-float-card:hover {
+  transform: translateY(-4px) scale(1.05);
+}
+
+.card-cream {
+  background: #fffdfa;
+}
+
+.card-yellow {
+  background: #fef9c3;
+  border-color: #713f12;
+  box-shadow: 4px 4px 0 #854d0e;
+}
+
+.card-pin {
+  position: absolute;
+  top: -10px;
+  right: 10px;
+  font-size: 16px;
+  filter: drop-shadow(0 2px 3px rgba(0,0,0,0.3));
+}
+
+.gacha-float-pill {
+  position: absolute;
+  padding: 8px 18px;
+  border-radius: 9999px;
+  border: 3px solid #3b0764;
+  box-shadow: 4px 4px 0 #3b0764;
+  cursor: grab;
+  z-index: 25;
+  background: #ffffff;
+  transition: transform 0.2s ease;
+}
+
+.gacha-float-pill:hover {
+  transform: translateY(-3px) scale(1.06);
+}
+
+.pill-lavender {
+  background: #f3e8ff;
+  border-color: #6b21a8;
+}
+
+/* Pure 3D Arcade Cabinet Box */
+.gachapon-machine-cabinet-3d {
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  background: linear-gradient(180deg, #d8bbff 0%, #b967ff 45%, #9d4edd 100%);
+  border-radius: 44px 44px 28px 28px;
+  border: 6px solid #3b0764;
+  box-shadow:
+    0 30px 60px rgba(59, 7, 100, 0.4),
+    inset 0 4px 8px rgba(255, 255, 255, 0.4);
+  padding: 24px;
+  position: relative;
+  transition: transform 0.1s ease;
+}
+
+.gachapon-machine-cabinet-3d.gacha-shaking-active {
+  animation: gachaVibrate 0.07s linear infinite !important;
+}
+
+@keyframes gachaVibrate {
+  0% { transform: translate(1px, 1px) rotate(0.4deg); }
+  25% { transform: translate(-2px, -1px) rotate(-0.5deg); }
+  50% { transform: translate(2px, 0px) rotate(0.5deg); }
+  75% { transform: translate(-1px, 2px) rotate(-0.4deg); }
+  100% { transform: translate(0px, 0px) rotate(0deg); }
+}
+
+.gacha-glass-dome-shell {
+  cursor: grab;
+  user-select: none;
+}
+
+.gacha-glass-dome-shell:active {
+  cursor: grabbing;
+}
+
+.gacha-marquee-banner-plate {
+  background: #fffb96;
+  border: 4px solid #3b0764;
+  border-radius: 12px;
+  padding: 6px 24px;
+  text-align: center;
+  box-shadow: 3px 3px 0 #3b0764;
+  margin: 0 auto 16px;
+  width: max-content;
+}
+
+.gacha-marquee-banner-plate span {
+  font-family: 'Press Start 2P', monospace;
+  font-size: 1.15rem;
+  color: #3b0764;
+}
+
+/* Glass Dome Shell */
+.gacha-glass-dome-shell {
+  width: 100%;
+  height: 270px;
+  background: radial-gradient(circle at 45% 30%, rgba(255, 255, 255, 0.7) 0%, rgba(220, 180, 255, 0.3) 45%, rgba(126, 34, 206, 0.4) 100%);
+  border-radius: 30px;
+  border: 4px solid #3b0764;
+  position: relative;
+  overflow: hidden;
+  box-shadow:
+    inset 0 12px 28px rgba(255, 255, 255, 0.6),
+    inset 0 -12px 28px rgba(59, 7, 100, 0.4);
+}
+
+.gacha-physics-canvas-layer {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.gacha-glass-gloss-highlight {
+  position: absolute;
+  top: 14px;
+  left: 24px;
+  width: 80px;
+  height: 28px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.6);
+  transform: rotate(-15deg);
+  pointer-events: none;
+}
+
+/* Control Deck */
+.gacha-control-deck {
+  margin-top: 16px;
+  background: #7e22ce;
+  border: 4px solid #3b0764;
+  border-radius: 16px;
+  padding: 16px;
+  position: relative;
+}
+
+.gacha-slot-zero {
+  width: 30px;
+  height: 44px;
+  background: #e9d5ff;
+  border: 3px solid #3b0764;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: 'Press Start 2P', monospace;
+  font-size: 0.9rem;
+  color: #3b0764;
+}
+
+.gacha-center-hatch {
+  flex: 1;
+  height: 56px;
+  background: #240046;
+  border: 3px solid #3b0764;
+  border-radius: 8px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.hatch-open {
+  background: #ff71ce;
+  box-shadow: 0 0 25px #ff71ce;
+}
+
+.heart-token {
+  position: absolute;
+  color: #ff71ce;
+  font-size: 1.2rem;
+}
+
+.heart-a {
+  left: 8px;
+  bottom: 4px;
+  transform: rotate(-15deg);
+}
+
+.heart-b {
+  right: 8px;
+  bottom: 6px;
+  transform: rotate(15deg);
+}
+
+.heart-c {
+  bottom: 10px;
+  font-size: 1.4rem;
+}
+
+.gacha-three-vents {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.vent-bar {
+  width: 24px;
+  height: 3.5px;
+  background: #3b0764;
+  border-radius: 2px;
+}
+
+/* Crank Handle on the Right */
+.gacha-crank-side-mechanism {
+  position: absolute;
+  right: -28px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.gacha-crank-arm-lever {
+  width: 44px;
+  height: 12px;
+  background: #c084fc;
+  border: 3px solid #3b0764;
+  border-radius: 6px;
+  transform-origin: 6px 6px;
+  position: relative;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+.crank-ball-head {
+  position: absolute;
+  right: -8px;
+  top: -8px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #ff71ce;
+  border: 3px solid #3b0764;
+}
+
+.crank-rotating {
+  animation: crankSpin360 0.85s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@keyframes crankSpin360 {
+  0% {
+    transform: rotate(0deg);
+  }
+
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* Checkered Floor at Bottom */
+.gacha-bottom-checkered-floor {
+  height: 35px;
+  margin-top: 10px;
+  border-top: 3px solid #3b0764;
+  background: repeating-linear-gradient(90deg,
+      rgba(255, 255, 255, 0.2),
+      rgba(255, 255, 255, 0.2) 20px,
+      transparent 20px,
+      transparent 40px);
+  position: relative;
+}
+
+.floor-heart {
+  position: absolute;
+  color: #ff71ce;
+  font-size: 1.3rem;
+  filter: drop-shadow(2px 2px 0 rgba(0, 0, 0, 0.2));
+}
+
+.fh-1 {
+  left: 20%;
+  bottom: 4px;
+}
+
+.fh-2 {
+  left: 45%;
+  bottom: 6px;
+  transform: rotate(-20deg);
+  font-size: 1.6rem;
+}
+
+.fh-3 {
+  right: 25%;
+  bottom: 2px;
+  transform: rotate(15deg);
+}
+
+/* ==========================================================================
+   CLEAN MODAL POPUP (ZERO SCANLINES / 1080p CRYSTAL CLEAR)
+   ========================================================================== */
+.retro-modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.92);
+  backdrop-filter: blur(10px);
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.retro-modal-shell {
+  background: #140c24;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+  border-radius: 16px;
+  box-shadow: 0 25px 60px rgba(0, 0, 0, 0.95);
+  max-width: 860px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.gacha-prize-popup {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.9);
+  backdrop-filter: blur(8px);
+  z-index: 1500;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.gacha-prize-card {
+  background: #1e1038;
+  border: 4px solid #ff71ce;
+  box-shadow: 0 0 40px rgba(255, 113, 206, 0.5);
+  border-radius: 20px;
+  max-width: 440px;
+  width: 100%;
+  padding: 24px;
+  text-align: center;
+}
+
+.badge-pill {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.tag-chip {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  color: #e5e7eb;
+  font-size: 0.75rem;
+  padding: 3px 8px;
+  border-radius: 4px;
+}
+
+.hidden {
+  display: none !important;
+}
+
+/* ==========================================================================
+   MASTER RESPONSIVE STYLESHEET (Mobile / iPhone 16 / Tablets / iPad)
+   Placed at the bottom to naturally override desktop declarations
+   ========================================================================== */
+
+/* Tablet & Down (<= 960px) */
+@media (max-width: 960px) {
+  .profile-core-dock {
+    flex-direction: column !important;
+    gap: 1.5rem !important;
+  }
+  .ref4-exact-canvas {
+    min-height: auto !important;
+    padding: 1rem 0 !important;
+  }
+}
+
+/* Mobile Screens (<= 768px) */
+@media (max-width: 768px) {
+  /* 0. Global Mobile Hygiene */
+  html, body {
+    overflow-x: hidden !important;
+    max-width: 100vw !important;
+  }
+
+  /* 1. HUD Navigation Bar */
+  .retro-nav {
+    padding: 0.5rem 0.75rem !important;
+  }
+
+  /* 2. SECTION 1: Profile & Handheld Neko Console */
+  .ref4-stage-wrapper {
+    padding: 1.25rem 0.5rem 2.25rem !important;
+  }
+
+  .ref4-exact-canvas {
+    min-height: auto !important;
+    margin: 0.25rem auto 0 !important;
+    width: 100% !important;
+    padding: 0 !important;
+  }
+
+  .profile-core-dock {
+    flex-direction: column !important;
+    gap: 1.25rem !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .kawaii-avatar-console {
+    width: 100% !important;
+    max-width: 320px !important;
+    height: auto !important;
+    min-height: 350px !important;
+    box-shadow: 0 12px 24px rgba(244, 114, 182, 0.35), 4px 6px 0 #322435 !important;
+  }
+
+  .console-screen-bezel {
+    height: 210px !important;
+  }
+
+  .kawaii-status-card {
+    width: 100% !important;
+    max-width: 320px !important;
+  }
+
+  .neko-about-card {
+    width: 100% !important;
+    max-width: 350px !important;
+    padding: 16px 18px !important;
+    margin: 0 auto !important;
+    box-shadow: 4px 6px 0 #322435 !important;
+  }
+
+  .puffy-sticker-title {
+    font-size: 1.4rem !important;
+  }
+
+  .tape-social-btn {
+    font-size: 0.72rem !important;
+    padding: 4px 10px !important;
+    box-shadow: 2px 2px 0 #322435 !important;
+  }
+
+  /* HIDE intrusive perimeter floating stickers on mobile so the avatar console & about card are 100% clean and unobstructed! */
+  .ref4-drag-gamepad,
+  .ref4-drag-dose,
+  .ref4-drag-archery,
+  .ref4-drag-id123,
+  .ref4-drag-roundabout,
+  .ref4-drag-catexe,
+  .ref4-drag-tri-yellow,
+  .ref4-drag-tri-cyan {
+    display: none !important;
+  }
+
+  /* 3. SECTION 2: 3D Cartridge Rack */
+  .sweetboom-exact-stage {
+    padding: 1.5rem 0.5rem 2.5rem !important;
+  }
+
+  /* Category Filter Pills: Sleek Horizontal Swipe Bar */
+  #rack-filter-container {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
+    justify-content: flex-start !important;
+    gap: 8px !important;
+    padding: 4px 4px 10px 4px !important;
+    margin-bottom: 8px !important;
+    scrollbar-width: none !important;
+  }
+
+  #rack-filter-container::-webkit-scrollbar {
+    display: none !important;
+  }
+
+  .rack-category-pill {
+    flex-shrink: 0 !important;
+    font-size: 10px !important;
+    padding: 6px 14px !important;
+    white-space: nowrap !important;
+  }
+
+  /* Hide oversized decorative perimeter assets in Section 2 on mobile (Wii remote, Calculator, Scrabble, etc.) */
+  #cartridge-section .draggable-asset:not(#sweetboom-hover-tooltip) {
+    display: none !important;
+  }
+
+  /* Hide the 4-window corner panel that blocks the bottom of the 3D canvas on small screens */
+  .sweetboom-corner-accent-panel {
+    display: none !important;
+  }
+
+  /* 3D Canvas Box: Scaled for phone screens */
+  .sweetboom-isometric-rack-container {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    width: 100% !important;
+    padding: 0 !important;
+  }
+
+  #sweetboom-three-canvas-box {
+    height: 380px !important;
+    width: 100% !important;
+    border-radius: 20px !important;
+  }
+
+  /* Dock the Puffy Sticker Info Card cleanly below the 3D canvas instead of floating on top of it */
+  #sweetboom-hover-tooltip {
+    position: relative !important;
+    top: auto !important;
+    right: auto !important;
+    left: auto !important;
+    bottom: auto !important;
+    width: 100% !important;
+    max-width: 360px !important;
+    margin: 14px auto 0 !important;
+    transform: none !important;
+    z-index: 25 !important;
+  }
+
+  /* 4. FLOATING CASSETTE PLAYER MODAL (MOBILE FIX - iPhone / Android) */
+  .hama-fullscreen-player-modal {
+    justify-content: flex-start !important;
+    padding: 0 0 3rem 0 !important;
+    overflow-y: auto !important;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* Sticky Top Controls Bar: BACK and CLOSE always visible and reachable */
+  .hama-floating-top-controls {
+    position: sticky !important;
+    top: 0 !important;
+    z-index: 100 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    margin-bottom: 1rem !important;
+    padding: 10px 14px !important;
+    background: rgba(13, 6, 24, 0.95) !important;
+    backdrop-filter: blur(14px) !important;
+    -webkit-backdrop-filter: blur(14px) !important;
+    border-bottom: 2px solid rgba(255, 113, 206, 0.3) !important;
+    display: flex !important;
+    align-items: center !important;
+    justify-content: space-between !important;
+  }
+
+  /* Hide badge and tilt toggle on mobile to keep top bar clean and spacious */
+  .hama-floating-badge,
+  #hama-toggle-tilt-btn {
+    display: none !important;
+  }
+
+  .hama-floating-btn {
+    padding: 7px 14px !important;
+    font-size: 0.76rem !important;
+  }
+
+  .hama-floating-close-btn {
+    padding: 7px 14px !important;
+    font-size: 0.78rem !important;
+  }
+
+  /* Stage container on mobile */
+  .hama-floating-cassette-stage {
+    flex-direction: column !important;
+    align-items: center !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    padding: 0 14px !important;
+    gap: 1.25rem !important;
+  }
+
+  /* Hide decorative floating fruit stickers on mobile */
+  .hama-float-sticker {
+    display: none !important;
+  }
+
+  /* Top Sticker Badge: Flat & Centered */
+  #cassette-left-sticker-card {
+    transform: none !important;
+    width: 100% !important;
+    max-width: 350px !important;
+    margin: 0 auto !important;
+  }
+
+  #cassette-left-sticker-card:hover {
+    transform: none !important;
+  }
+
+  .sticker-die-cut-body {
+    padding: 12px 14px !important;
+    border-radius: 20px !important;
+  }
+
+  .sticker-title-area {
+    margin: 6px 0 !important;
+    min-height: auto !important;
+  }
+
+  #cassette-left-sticker-card .puffy-sticker-title {
+    font-size: 1.25rem !important;
+    line-height: 1.15 !important;
+  }
+
+  /* Cassette Tape Card: Flat, Scaled to Mobile Width, Zero Clipped Corners */
+  #hama-tilted-cassette-card {
+    transform: none !important;
+    width: 100% !important;
+    max-width: 350px !important;
+    margin: 0 auto !important;
+    padding: 12px 14px 16px !important;
+    border-radius: 16px !important;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.6) !important;
+  }
+
+  #hama-tilted-cassette-card:hover {
+    transform: none !important;
+  }
+
+  /* Lime Play Button: Contained Within Mobile Width, No Cutoff */
+  .hama-lime-play-btn {
+    right: 12px !important;
+    bottom: -16px !important;
+    font-size: 0.85rem !important;
+    padding: 7px 16px !important;
+    box-shadow: 3px 3px 0 #000 !important;
+  }
+
+  /* Reel sizes on mobile */
+  .active-spinning-reel {
+    width: 48px !important;
+    height: 48px !important;
+  }
+
+  /* Right Shelf & Chapter Spines: Sleek Horizontal Touch-Scroll Row instead of giant vertical block */
+  .hama-right-shelf {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 8px !important;
+    width: 100% !important;
+    max-width: 350px !important;
+    margin: 0.75rem auto 1.5rem auto !important;
+  }
+
+  .hama-spines-flex {
+    display: flex !important;
+    flex-direction: row !important;
+    overflow-x: auto !important;
+    overflow-y: hidden !important;
+    max-height: none !important;
+    -webkit-overflow-scrolling: touch;
+    gap: 8px !important;
+    padding: 4px 2px 8px 2px !important;
+    scrollbar-width: thin !important;
+  }
+
+  .hama-spines-flex::-webkit-scrollbar {
+    height: 5px !important;
+  }
+
+  .hama-spine-tab {
+    flex: 0 0 auto !important;
+    min-width: 130px !important;
+    padding: 8px 12px !important;
+  }
+
+  .hama-next-arrow-btn {
+    width: 100% !important;
+    padding: 8px 14px !important;
+    font-size: 0.8rem !important;
+    box-shadow: 2px 2px 0 #000 !important;
+  }
+
+  /* Smooth flat animations for mobile */
+  .cassette-enter-from-left {
+    animation: mobileCassetteEnter 0.4s ease-out forwards !important;
+  }
+
+  .cassette-exit-to-left {
+    animation: mobileCassetteExit 0.2s ease-in forwards !important;
+  }
+
+  .cassette-enter-from-right {
+    animation: mobileCassetteArrive 0.3s ease-out forwards !important;
+  }
+}
+
+@keyframes mobileCassetteEnter {
+  0% { opacity: 0; transform: translateY(18px) scale(0.96); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes mobileCassetteExit {
+  0% { opacity: 1; transform: translateX(0); }
+  100% { opacity: 0; transform: translateX(-60px); }
+}
+
+@keyframes mobileCassetteArrive {
+  0% { opacity: 0; transform: translateX(60px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+/* Small Phones (<= 640px) */
+@media (max-width: 640px) {
+  /* 4. SECTION 3: Gachapon Machine */
+  .gachapon-exact-stage {
+    padding: 1.5rem 0.5rem 2.5rem !important;
+  }
+
+  .gachapon-machine-cabinet-3d {
+    max-width: 330px !important;
+    padding: 16px !important;
+    border-width: 4px !important;
+    border-radius: 32px 32px 24px 24px !important;
+  }
+
+  .gacha-glass-dome-shell {
+    height: 220px !important;
+    border-radius: 22px !important;
+    border-width: 3px !important;
+  }
+
+  .gacha-marquee-banner-plate {
+    padding: 4px 16px !important;
+    margin-bottom: 12px !important;
+    border-width: 3px !important;
+  }
+
+  .gacha-marquee-banner-plate span {
+    font-size: 0.9rem !important;
+  }
+
+  .gacha-control-deck {
+    margin-top: 12px !important;
+    padding: 12px !important;
+    border-width: 3px !important;
+  }
+
+  .gacha-crank-side-mechanism {
+    right: -10px !important;
+    width: 46px !important;
+    height: 46px !important;
+  }
+
+  .gacha-crank-arm-lever {
+    width: 32px !important;
+    height: 10px !important;
+    border-width: 2.5px !important;
+  }
+
+  .crank-ball-head {
+    width: 18px !important;
+    height: 18px !important;
+    top: -5px !important;
+    right: -5px !important;
+  }
+}
